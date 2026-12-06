@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Speech of Life, The CDD Framework | Daniel Mwendanga</title>
+<meta name="description" content="The Speech of Life: the CDD Framework of Daniel Mwendanga. Clarity, Discipline, Direction. From where you are, to where you belong."/>
+<style>
+:root{--dark:#0A1A40;--navy:#0F2660;--navy2:#1B3A8A;--gold:#C9A84C;--gold2:#e0be6a;--cream:#F9F7F2;--ink:#1c1c28;--gray:#5a5e6e;--line:#e4ddc9;--paper:#ffffff}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,'Times New Roman',serif;}
+html{scroll-behavior:smooth;}
+body{color:var(--ink);background:var(--paper);line-height:1.75;font-size:17px;}
+img{max-width:100%;}
+a{color:var(--navy);}
+.wrap{max-width:1120px;margin:0 auto;padding:0 5%;}
+.wrap.narrow{max-width:780px;}
+.lang-block{display:none;}
+.lang-block.on{display:block;}
+/* LANGUAGE BAR */
+.langbar{background:var(--dark);border-bottom:1px solid rgba(201,168,76,.25);padding:7px 5%;display:flex;justify-content:flex-end;align-items:center;gap:4px;position:relative;z-index:60;}
+.langbar .lbl{color:rgba(255,255,255,.45);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;margin-right:10px;}
+.lb{background:transparent;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.6);padding:4px 15px;font-size:.74rem;letter-spacing:.12em;cursor:pointer;}
+.lb.active{background:var(--gold);color:var(--dark);border-color:var(--gold);font-weight:bold;}
+.lb:hover:not(.active){color:#fff;border-color:rgba(255,255,255,.6);}
+/* NAV */
+nav{background:rgba(10,26,64,.98);border-bottom:1px solid rgba(201,168,76,.3);}
+.ni{display:flex;align-items:center;justify-content:space-between;min-height:66px;max-width:1120px;margin:0 auto;padding:0 5%;}
+.logo{color:#fff;font-size:1.25rem;letter-spacing:.03em;text-decoration:none;}
+.logo b{color:var(--gold);font-weight:normal;}
+.backnav{color:rgba(255,255,255,.82);text-decoration:none;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;}
+.backnav:hover{color:var(--gold);}
+/* SPEECH HERO */
+.speech-hero{background:var(--dark);color:#fff;padding:84px 0 64px;text-align:center;}
+.kicker{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem;}
+.speech-hero h1{font-size:clamp(2.4rem,5.6vw,4rem);font-weight:normal;line-height:1.1;margin-bottom:.4rem;}
+.rule{width:64px;height:2px;background:var(--gold);margin:1.3rem auto;}
+.speech-hero .subtitle{font-size:clamp(1.05rem,2.2vw,1.35rem);font-style:italic;color:rgba(255,255,255,.9);}
+/* PHOTO BAND */
+.photoband{padding:0;background:var(--cream);}
+.photoband figure{max-width:1120px;margin:0 auto;padding:0 5%;}
+.photoband img{width:100%;height:auto;display:block;}
+.credit{font-size:.74rem;color:var(--gray);font-style:italic;padding:.5rem 0 1rem;}
+.credit a{color:var(--gray);}
+/* SPEECH BODY */
+.speech{padding:70px 0 84px;}
+.speech p{font-size:1.13rem;margin-bottom:1.5rem;color:#2b2b36;}
+.speech p.beat{font-size:1.45rem;color:var(--navy);border-left:3px solid var(--gold);padding:.2rem 0 .2rem 1.2rem;margin:2.4rem 0 1.5rem;}
+.speech p.order{font-size:1.25rem;color:var(--navy);font-style:italic;}
+.bookline{text-align:center;margin:3rem 0 1rem;}
+.btn{display:inline-block;padding:14px 30px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:2px solid var(--gold);}
+.btn.goldfill{background:var(--gold);color:var(--dark);font-weight:bold;border-color:var(--gold);}
+.btn.goldfill:hover{background:var(--gold2);border-color:var(--gold2);}
+.backline{text-align:center;margin-top:2.2rem;}
+.backline a{font-size:.95rem;letter-spacing:.05em;}
+/* FOOTER */
+footer{background:var(--dark);color:rgba(255,255,255,.65);padding:44px 0 30px;border-top:1px solid rgba(201,168,76,.3);text-align:center;}
+footer .brand{color:#fff;font-size:1.2rem;}
+footer .brand b{color:var(--gold);font-weight:normal;}
+footer a{color:rgba(255,255,255,.75);}
+footer a:hover{color:var(--gold);}
+footer .fine{font-size:.8rem;color:rgba(255,255,255,.4);margin-top:.8rem;}
+@media(max-width:900px){/* header stays one row at this width: no .ni wrap (fix 2026-11-21) */}
+.logo{display:inline-flex;align-items:center;gap:.6rem;}
+.brandmark{height:46px;width:46px;border-radius:10px;object-fit:cover;display:block;}
+
+/* MOBILE MENU, OVERLAY PANEL (fix 2026-11-21): the page links stay hidden inside the menu.
+   Closed by default. When opened, the list drops as a solid panel fixed under the header
+   bar and covers everything below it, so the reader never sees the page through the menu. */
+@media (max-width:1320px){
+  .nl{position:fixed;top:66px;left:0;right:0;bottom:0;max-height:none;height:calc(100dvh - 66px);overflow-y:auto;z-index:60;}
+}
+/* HEADER NAME STACK (Daniel's proposal, 2026-11-21): on menu widths the surname drops
+   under the first name, so the name never runs into the MENU button. */
+.logoname br{display:none;}
+@media (max-width:1320px){
+  .logoname br{display:inline;}
+  .logoname{line-height:1.12;}
+}
+</style>
+<link rel="icon" type="image/png" href="assets/daniel-mwendanga-personal-logo-v1.png"/>
+</head>
+<body>
+
+<div class="langbar"><span class="lbl">Language</span><button class="lb" data-setlang="en">EN</button><button class="lb" data-setlang="fr">FR</button><button class="lb" data-setlang="es">ES</button></div>
+
+<div class="lang-block" data-lang="en">
+<nav><div class="ni"><a class='logo' href='/'><img class="brandmark" src="assets/daniel-mwendanga-personal-logo-v1.png" alt="Daniel Mwendanga logo"/><span class="logoname">Daniel <br/><b>Mwendanga</b></span></a><a class='backnav' href='/'>Back to DanielMwendanga.com</a></div></nav>
+<header class="speech-hero"><div class="wrap">
+  <div class="kicker">The CDD Framework</div>
+  <h1>The Speech of Life</h1>
+  <div class="rule"></div>
+  <p class="subtitle">The CDD Framework: Clarity, Discipline, Direction</p>
+</div></header>
+<section class="photoband"><figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Sunrise_over_Steens_Mountain%2C_Greater_Sage_Grouse_Lek_Count_Near_Steens_Mountain%2C_April_2016_%2827052671121%29.jpg/1280px-Sunrise_over_Steens_Mountain%2C_Greater_Sage_Grouse_Lek_Count_Near_Steens_Mountain%2C_April_2016_%2827052671121%29.jpg" alt="Sunrise over Steens Mountain, a new day beginning over the high desert"/>
+  <figcaption class="credit">Sunrise over Steens Mountain, Oregon. Photo: Bureau of Land Management Oregon and Washington, via <a href="https://commons.wikimedia.org/wiki/File:Sunrise_over_Steens_Mountain,_Greater_Sage_Grouse_Lek_Count_Near_Steens_Mountain,_April_2016_(27052671121).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain.</figcaption>
+</figure></section>
+<main class="speech"><div class="wrap narrow">
+  <p>There is a moment in a person's life when the ground moves.</p>
+  <p>A marriage ends. A country is left behind. A career built over years closes in a single letter. And in that moment, the question is not what happened to you. The question is: where do you stand now, and what will you build from here?</p>
+  <p>I know that ground. I have stood on it, and I have walked with many who stood on it too. This framework was not born in a classroom. It was born in real rooms, with real people, in the middle of real loss.</p>
+  <p class="beat">Clarity first.</p>
+  <p>Before anything can be rebuilt, a person must see their own life as it truly is. Not as others describe it. Not as fear paints it. As it is. Clarity is the courage to name where you are without shame, and to name where you belong without apology. A man who cannot see his life clearly will rebuild the wrong house on the right land.</p>
+  <p class="beat">Then Discipline.</p>
+  <p>Vision without discipline is a speech that ends when the applause ends. Discipline is the quiet decision repeated every day: to rise, to keep the word you gave yourself, to do the small faithful thing when nobody is watching. Reconstruction is not an event. It is a rhythm.</p>
+  <p class="beat">Then Direction.</p>
+  <p>A person can be clear and disciplined and still walk in circles. Direction is the chosen road: the future reconnected with the present. We give less importance to the past, without ignoring it. The past is a teacher, not a landlord. It does not collect rent on your future.</p>
+  <p class="order">This is the order: Clarity. Discipline. Direction. See truly. Stand faithfully. Walk purposefully.</p>
+  <p>I am not a therapist. I am a life coach. I use faith-based communication to rebuild relationships, and to rebuild lives, because a human being is not a problem to be solved. A human being is a dignity to be restored.</p>
+  <p>So if you are standing where the ground moved, hear this: your story is not finished. What fell can be rebuilt. What was broken can be carried forward differently. And you do not have to walk that road alone, or unseen.</p>
+  <p>From where you are, to where you belong. That is the whole journey. Let us begin.</p>
+  <p class="bookline"><a class="btn goldfill" href="https://calendly.com/mwendangamudasa/30min" target="_blank" rel="noopener">Begin with a free discovery call</a></p>
+  <p class="backline"><a href='/'>Back to DanielMwendanga.com</a></p>
+</div></main>
+</div>
+
+<div class="lang-block" data-lang="fr">
+<nav><div class="ni"><a class='logo' href='/'><img class="brandmark" src="assets/daniel-mwendanga-personal-logo-v1.png" alt="Daniel Mwendanga logo"/><span class="logoname">Daniel <br/><b>Mwendanga</b></span></a><a class='backnav' href='/'>Retour à DanielMwendanga.com</a></div></nav>
+<header class="speech-hero"><div class="wrap">
+  <div class="kicker">Le cadre CDD</div>
+  <h1>Le Discours de Vie</h1>
+  <div class="rule"></div>
+  <p class="subtitle">Le cadre CDD : Clarté, Discipline, Direction</p>
+</div></header>
+<section class="photoband"><figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Sunrise_over_Steens_Mountain%2C_Greater_Sage_Grouse_Lek_Count_Near_Steens_Mountain%2C_April_2016_%2827052671121%29.jpg/1280px-Sunrise_over_Steens_Mountain%2C_Greater_Sage_Grouse_Lek_Count_Near_Steens_Mountain%2C_April_2016_%2827052671121%29.jpg" alt="Lever de soleil sur la montagne Steens, un jour nouveau qui commence sur le haut désert"/>
+  <figcaption class="credit">Lever de soleil sur la montagne Steens, Oregon. Photo : Bureau of Land Management Oregon and Washington, via <a href="https://commons.wikimedia.org/wiki/File:Sunrise_over_Steens_Mountain,_Greater_Sage_Grouse_Lek_Count_Near_Steens_Mountain,_April_2016_(27052671121).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, domaine public.</figcaption>
+</figure></section>
+<main class="speech"><div class="wrap narrow">
+  <p>Il y a un moment dans la vie d'une personne où le sol se met à bouger.</p>
+  <p>Un mariage se termine. Un pays est laissé derrière soi. Une carrière construite pendant des années se referme en une seule lettre. Et dans ce moment, la question n'est pas ce qui vous est arrivé. La question est : où vous tenez-vous maintenant, et que allez-vous construire à partir d'ici ?</p>
+  <p>Je connais ce sol. Je m'y suis tenu, et j'ai marché avec beaucoup de personnes qui s'y sont tenues aussi. Ce cadre n'est pas né dans une salle de classe. Il est né dans de vraies pièces, avec de vraies personnes, au milieu de vraies pertes.</p>
+  <p class="beat">La Clarté d'abord.</p>
+  <p>Avant que quoi que ce soit puisse être reconstruit, une personne doit voir sa propre vie telle qu'elle est vraiment. Non pas telle que les autres la décrivent. Non pas telle que la peur la dessine. Telle qu'elle est. La clarté est le courage de nommer où vous êtes sans honte, et de nommer où est votre place sans vous excuser. Un homme qui ne peut pas voir sa vie clairement reconstruira la mauvaise maison sur la bonne terre.</p>
+  <p class="beat">Puis la Discipline.</p>
+  <p>Une vision sans discipline est un discours qui se termine quand les applaudissements se terminent. La discipline est la décision silencieuse répétée chaque jour : se lever, tenir la parole que vous vous êtes donnée, faire la petite chose fidèle quand personne ne regarde. La reconstruction n'est pas un événement. C'est un rythme.</p>
+  <p class="beat">Puis la Direction.</p>
+  <p>Une personne peut être claire et disciplinée et pourtant tourner en rond. La direction est la route choisie : l'avenir reconnecté avec le présent. Nous accordons moins d'importance au passé, sans l'ignorer. Le passé est un maître, pas un propriétaire. Il ne perçoit pas de loyer sur votre avenir.</p>
+  <p class="order">Voici l'ordre : Clarté. Discipline. Direction. Voir avec vérité. Se tenir avec fidélité. Marcher avec détermination.</p>
+  <p>Je ne suis pas un thérapeute. Je suis un coach de vie. J'utilise une communication fondée sur la foi pour reconstruire les relations, et pour reconstruire des vies, parce qu'un être humain n'est pas un problème à résoudre. Un être humain est une dignité à restaurer.</p>
+  <p>Alors si vous vous tenez là où le sol a bougé, entendez ceci : votre histoire n'est pas terminée. Ce qui est tombé peut être reconstruit. Ce qui a été brisé peut être porté autrement vers l'avant. Et vous n'avez pas à marcher sur cette route seul, ni sans être vu.</p>
+  <p>De là où vous êtes, à là où est votre place. C'est tout le voyage. Commençons.</p>
+  <p class="bookline"><a class="btn goldfill" href="https://calendly.com/mwendangamudasa/30min" target="_blank" rel="noopener">Commencer par un appel découverte gratuit</a></p>
+  <p class="backline"><a href='/'>Retour à DanielMwendanga.com</a></p>
+</div></main>
+</div>
+
+<div class="lang-block" data-lang="es">
+<nav><div class="ni"><a class='logo' href='/'><img class="brandmark" src="assets/daniel-mwendanga-personal-logo-v1.png" alt="Daniel Mwendanga logo"/><span class="logoname">Daniel <br/><b>Mwendanga</b></span></a><a class='backnav' href='/'>Volver a DanielMwendanga.com</a></div></nav>
+<header class="speech-hero"><div class="wrap">
+  <div class="kicker">El Marco CDD</div>
+  <h1>El Discurso de Vida</h1>
+  <div class="rule"></div>
+  <p class="subtitle">El Marco CDD: Claridad, Disciplina, Dirección</p>
+</div></header>
+<section class="photoband"><figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Sunrise_over_Steens_Mountain%2C_Greater_Sage_Grouse_Lek_Count_Near_Steens_Mountain%2C_April_2016_%2827052671121%29.jpg/1280px-Sunrise_over_Steens_Mountain%2C_Greater_Sage_Grouse_Lek_Count_Near_Steens_Mountain%2C_April_2016_%2827052671121%29.jpg" alt="Amanecer sobre la montaña Steens, un día nuevo que comienza sobre el desierto alto"/>
+  <figcaption class="credit">Amanecer sobre la montaña Steens, Oregón. Foto: Bureau of Land Management Oregon and Washington, vía <a href="https://commons.wikimedia.org/wiki/File:Sunrise_over_Steens_Mountain,_Greater_Sage_Grouse_Lek_Count_Near_Steens_Mountain,_April_2016_(27052671121).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, dominio público.</figcaption>
+</figure></section>
+<main class="speech"><div class="wrap narrow">
+  <p>Hay un momento en la vida de una persona en que el suelo se mueve.</p>
+  <p>Un matrimonio termina. Un país queda atrás. Una carrera construida durante años se cierra con una sola carta. Y en ese momento, la pregunta no es qué te pasó. La pregunta es: ¿dónde estás parado ahora, y qué vas a construir desde aquí?</p>
+  <p>Conozco ese suelo. He estado parado sobre él, y he caminado con muchos que también estuvieron parados sobre él. Este marco no nació en un aula. Nació en habitaciones reales, con personas reales, en medio de pérdidas reales.</p>
+  <p class="beat">Primero, la Claridad.</p>
+  <p>Antes de que algo pueda reconstruirse, una persona debe ver su propia vida tal como es en verdad. No como otros la describen. No como el miedo la pinta. Tal como es. La claridad es el valor de nombrar dónde estás sin vergüenza, y de nombrar dónde perteneces sin pedir disculpas. Un hombre que no puede ver su vida con claridad reconstruirá la casa equivocada en la tierra correcta.</p>
+  <p class="beat">Luego, la Disciplina.</p>
+  <p>La visión sin disciplina es un discurso que termina cuando termina el aplauso. La disciplina es la decisión silenciosa repetida cada día: levantarse, mantener la palabra que te diste, hacer la pequeña cosa fiel cuando nadie está mirando. La reconstrucción no es un evento. Es un ritmo.</p>
+  <p class="beat">Luego, la Dirección.</p>
+  <p>Una persona puede ser clara y disciplinada y aun así caminar en círculos. La dirección es el camino elegido: el futuro reconectado con el presente. Damos menos importancia al pasado, sin ignorarlo. El pasado es un maestro, no un casero. No cobra alquiler sobre tu futuro.</p>
+  <p class="order">Este es el orden: Claridad. Disciplina. Dirección. Ver con verdad. Mantenerse con fidelidad. Caminar con propósito.</p>
+  <p>No soy un terapeuta. Soy un coach de vida. Utilizo una comunicación basada en la fe para reconstruir relaciones, y para reconstruir vidas, porque un ser humano no es un problema por resolver. Un ser humano es una dignidad por restaurar.</p>
+  <p>Así que si estás parado donde el suelo se movió, escucha esto: tu historia no ha terminado. Lo que cayó puede reconstruirse. Lo que se rompió puede llevarse hacia adelante de otra manera. Y no tienes que caminar ese camino solo, ni sin ser visto.</p>
+  <p>Desde donde estás, hasta donde perteneces. Ese es todo el viaje. Comencemos.</p>
+  <p class="bookline"><a class="btn goldfill" href="https://calendly.com/mwendangamudasa/30min" target="_blank" rel="noopener">Comienza con una llamada de descubrimiento gratuita</a></p>
+  <p class="backline"><a href='/'>Volver a DanielMwendanga.com</a></p>
+</div></main>
+</div>
+
+<footer><div class="wrap">
+  <div class="brand">Daniel <b>Mwendanga</b></div>
+  <p><a href='/'>DanielMwendanga.com</a></p>
+  <div class="fine">&copy; 2026 <strong>Daniel Mwendanga</strong></div>
+</div></footer>
+
+<script>
+function setLang(l){
+  if(['en','fr','es'].indexOf(l)<0){l='en';}
+  var blocks=document.querySelectorAll('.lang-block');
+  for(var i=0;i<blocks.length;i++){blocks[i].classList.toggle('on',blocks[i].getAttribute('data-lang')===l);}
+  var btns=document.querySelectorAll('[data-setlang]');
+  for(var j=0;j<btns.length;j++){btns[j].classList.toggle('active',btns[j].getAttribute('data-setlang')===l);}
+  document.documentElement.setAttribute('lang',l);
+  try{localStorage.setItem('dm_lang',l);}catch(e){}
+}
+document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';
+  try{saved=localStorage.getItem('dm_lang')||'en';}catch(e){}
+  setLang(saved);
+  var btns=document.querySelectorAll('[data-setlang]');
+  for(var i=0;i<btns.length;i++){btns[i].addEventListener('click',function(){setLang(this.getAttribute('data-setlang'));window.scrollTo(0,0);});}
+});
+</script>
+<style>
+#danaiFab{position:fixed;right:18px;bottom:18px;z-index:998;background:#C9A227;color:#0A1A40;border:1px solid #0A1A40;padding:.45rem 1.1rem .45rem .5rem;border-radius:999px;display:flex;align-items:center;gap:.55rem;font-family:Georgia,serif;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 4px 18px rgba(10,26,64,.35);}
+#danaiPanel{position:fixed;right:18px;bottom:18px;z-index:999;width:380px;max-width:calc(100vw - 20px);height:560px;max-height:calc(100vh - 40px);background:#fff;border:1px solid #0A1A40;box-shadow:0 10px 40px rgba(10,26,64,.4);display:none;flex-direction:column;font-family:Georgia,serif;}
+#danaiPanel.open{display:flex;}
+.danai-head{background:#0A1A40;color:#fff;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:flex-start;}
+.danai-head strong{font-size:1.15rem;display:block;}
+.danai-head span{font-size:.78rem;color:#cfd8ee;display:block;margin-top:.15rem;}
+.danai-x{background:none;border:none;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer;padding:0 0 0 1rem;}
+#danaiMsgs{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem;background:#f7f5ef;}
+.danai-msg{max-width:85%;padding:.6rem .8rem;font-size:.92rem;line-height:1.45;border:1px solid #ddd6c4;}
+.danai-msg.bot{background:#fff;align-self:flex-start;}
+.danai-msg.me{background:#0A1A40;color:#fff;align-self:flex-end;}
+.danai-send{display:inline-block;margin:.3rem .3rem 0 0;background:#C9A227;color:#0A1A40;padding:.45rem .8rem;font-weight:bold;font-size:.85rem;text-decoration:none;border:1px solid #0A1A40;}
+#danaiChips{display:flex;flex-wrap:wrap;gap:.4rem;padding:.6rem .8rem;border-top:1px solid #ddd6c4;background:#fff;}
+#danaiChips button{background:#fff;border:1px solid #0A1A40;color:#0A1A40;padding:.35rem .7rem;font-family:Georgia,serif;font-size:.82rem;cursor:pointer;}
+#danaiChips button:hover{background:#C9A227;}
+#danaiForm{display:flex;border-top:1px solid #0A1A40;}
+#danaiInput{flex:1;border:none;padding:.75rem;font-family:Georgia,serif;font-size:.95rem;outline:none;}
+#danaiSend{background:#0A1A40;color:#fff;border:none;padding:0 1.1rem;font-family:Georgia,serif;font-weight:bold;cursor:pointer;}
+@media (max-width:640px){#danaiPanel{right:10px;bottom:10px;}}
+@keyframes danaiPulse{0%{box-shadow:0 4px 18px rgba(10,26,64,.35),0 0 0 0 rgba(201,162,39,.55);}70%{box-shadow:0 4px 18px rgba(10,26,64,.35),0 0 0 16px rgba(201,162,39,0);}100%{box-shadow:0 4px 18px rgba(10,26,64,.35),0 0 0 0 rgba(201,162,39,0);}}
+#danaiFab{animation:danaiPulse 2.2s ease-out infinite;}
+#danaiFab.seen{animation:none;}
+@keyframes danaiBreathe{0%,100%{transform:scale(1);}50%{transform:scale(1.08);}}
+#danaiFab img{animation:danaiBreathe 3s ease-in-out infinite;}
+.danai-head img{animation:danaiBreathe 4.5s ease-in-out infinite;}
+@media (prefers-reduced-motion: reduce){#danaiFab,#danaiFab img,.danai-head img{animation:none;}}
+
+</style>
+<button id="danaiFab" type="button" onclick="danaiOpen()"><img src="danai-avatar.png" alt="" style="width:32px;height:32px;display:block;border-radius:50%;"/>DanAI</button>
+<div id="danaiPanel" role="dialog" aria-label="DanAI">
+  <div class="danai-head"><img src="danai-avatar.png" alt="" style="width:40px;height:40px;display:block;margin-right:.7rem;border-radius:50%;"/><div style="flex:1;"><strong>DanAI</strong><span id="danaiSub"></span></div><button type="button" class="danai-x" onclick="danaiClose()" aria-label="Close">&times;</button></div>
+  <div id="danaiMsgs"></div>
+  <div id="danaiChips"></div>
+  <form id="danaiForm" onsubmit="return danaiSubmit(event)"><input id="danaiInput" autocomplete="off"/><button type="submit" id="danaiSend"></button></form>
+</div>
+<script>
+var DANAI_L = {
+en: {sub: "Looked after by king, Daniel's chief of staff.",
+greet: "Welcome to Daniel Mwendanga's website. I am DanAI, his assistant. Ask me anything about the coaching, the journeys, Broken Hearts, the House of Dignity, or mentorship. If I cannot settle it, I will carry your message to king, Daniel's chief of staff.",
+ph: "Write your question...", send: "Send",
+chips: ["Coaching", "DanTravels journeys", "Broken Hearts", "House of Dignity", "Talk to Daniel"],
+a: {
+coaching: "Daniel coaches people who are rebuilding: after divorce, migration, a career or financial fall. The work follows his CDD framework: Clarity, Discipline, Direction. It begins with a Clarity Session, and the Coaching page carries every offer, with its price, in the open.",
+journeys: "DanTravels journeys are announced on the DanTravels page and on its Facebook page as they open. Members of the interest list hear first, before any public announcement. If a journey you hope for is not announced yet, join the list and you will not miss it.",
+join: "The interest list is how every journey begins. Leave your name and how to reach you here in the chat, or through the Contact page, and you will receive each journey announcement first. There is no payment and no obligation at this stage.",
+briefing: "Before each departure, every traveler receives a briefing prepared for that destination: flights, hotels, museums and sites worth the time, local restaurants, and how to move locally. You travel prepared, not guessing.",
+who: "Members, clients and partners travel with DanTravels, in small groups, led with local knowledge. The journeys are built to heal and to give back, not to consume a place.",
+broken: "The Broken Hearts Association is a free community Daniel founded for people who have already fallen and are getting back up: peer support, and a room where no one has to perform strength. Its page explains how to join the room.",
+dignity: "The House of Dignity is Daniel's initiative on homelessness and shelter reform, born from his own season in a Washington, DC shelter: dignity first, always. Its page tells the story.",
+mentorship: "Through Mentors Global Legacy, experienced people volunteer what they know to a rising generation. The Mentorship page shows how mentors and mentees join.",
+book: "The gold Book a Call button at the top of every page opens Daniel's calendar for a free discovery call. If you prefer to write first, use the Contact page, or leave your message here and I will carry it to king.",
+contact: "You can write to Daniel at daniel@danielmwendanga.com, or through the Contact page. Messages left here in the chat are carried to king, his chief of staff.",
+price: "Prices are published in the open, on the page of each offer or journey, and I never quote figures in chat, so that no one is ever promised a wrong number. Join the interest list for journeys, or open the Coaching page for the coaching offers.",
+daniel: "Daniel Mwendanga is a life coach and humanitarian professional based in Washington, DC. These pages are his houses: the coaching practice, Broken Hearts, the House of Dignity, DanTravels, and the mentorship. His own story is on the About page."},
+fallback: "That one is for a human, and I will carry it to king, Daniel's chief of staff, together with your name and how to reach you. You will receive a personal answer. First, what is your name?",
+askQ: "Tell me your question, in your own words.",
+askName: "What is your name?",
+askContact: "And how can Daniel's team reach you: an email or a WhatsApp number?",
+ready: "Your message is ready. Choose how it travels to king:",
+wa: "Send by WhatsApp", mail: "Send by email",
+sent: "Thank you. Once you send it, king prepares your answer personally. Is there anything else I can help with?",
+joinPreset: "I would like to join the DanTravels interest list."},
+fr: {sub: "Suivi par king, le chef de cabinet de Daniel.",
+greet: "Bienvenue sur le site de Daniel Mwendanga. Je suis DanAI, son assistant. Posez-moi vos questions sur le coaching, les voyages, Broken Hearts, la Maison de la Dignité ou le mentorat. Si je ne peux pas régler quelque chose, je porterai votre message à king, le chef de cabinet de Daniel.",
+ph: "Écrivez votre question...", send: "Envoyer",
+chips: ["Coaching", "Voyages DanTravels", "Broken Hearts", "Maison de la Dignité", "Parler à Daniel"],
+a: {
+coaching: "Daniel accompagne des personnes qui se reconstruisent : après un divorce, une migration, une chute professionnelle ou financière. Le travail suit son cadre CDD : Clarté, Discipline, Direction. Tout commence par une session de clarté, et la page Coaching présente chaque offre, avec son prix, au grand jour.",
+journeys: "Les voyages DanTravels sont annoncés sur la page DanTravels et sur sa page Facebook dès leur ouverture. Les membres de la liste d'intérêt sont informés en premier, avant toute annonce publique. Si le voyage que vous espérez n'est pas encore annoncé, rejoignez la liste et vous ne le manquerez pas.",
+join: "La liste d'intérêt est le point de départ de chaque voyage. Laissez votre nom et un moyen de vous joindre ici dans le chat, ou via la page Contact, et vous recevrez chaque annonce de voyage en premier. Il n'y a ni paiement ni engagement à ce stade.",
+briefing: "Avant chaque départ, chaque voyageur reçoit un briefing préparé pour cette destination : vols, hôtels, musées et lieux qui valent le temps, restaurants locaux, et comment se déplacer sur place. Vous voyagez préparé, sans deviner.",
+who: "Les membres, clients et partenaires voyagent avec DanTravels, en petits groupes, guidés par une connaissance du terrain. Ces voyages sont pensés pour guérir et pour redonner, pas pour consommer un lieu.",
+broken: "Broken Hearts Association est une communauté gratuite fondée par Daniel pour les personnes qui sont déjà tombées et qui se relèvent : un soutien entre pairs, et une pièce où personne ne doit jouer les forts. Sa page explique comment rejoindre la pièce.",
+dignity: "La Maison de la Dignité est l'initiative de Daniel sur le sans-abrisme et la réforme des refuges, née de sa propre saison dans un refuge à Washington, DC : la dignité d'abord, toujours. Sa page raconte l'histoire.",
+mentorship: "À travers Mentors Global Legacy, des personnes d'expérience offrent bénévolement leur savoir à une génération qui monte. La page Mentorat montre comment mentors et mentorés rejoignent.",
+book: "Le bouton doré Réserver un appel, en haut de chaque page, ouvre l'agenda de Daniel pour un appel découverte gratuit. Si vous préférez écrire d'abord, passez par la page Contact, ou laissez votre message ici et je le porterai à king.",
+contact: "Vous pouvez écrire à Daniel à daniel@danielmwendanga.com, ou via la page Contact. Les messages laissés ici, dans le chat, sont portés à king, son chef de cabinet.",
+price: "Les prix sont publiés au grand jour, sur la page de chaque offre ou voyage, et je ne donne jamais de chiffres dans le chat, pour que personne ne reçoive jamais un nombre erroné. Rejoignez la liste d'intérêt pour les voyages, ou ouvrez la page Coaching pour les offres de coaching.",
+daniel: "Daniel Mwendanga est coach de vie et professionnel humanitaire, basé à Washington, DC. Ces pages sont ses maisons : le coaching, Broken Hearts, la Maison de la Dignité, DanTravels et le mentorat. Son histoire est sur la page À propos."},
+fallback: "Celle-ci est pour un humain, et je la porterai à king, le chef de cabinet de Daniel, avec votre nom et un moyen de vous joindre. Vous recevrez une réponse personnelle. D'abord, quel est votre nom ?",
+askQ: "Dites-moi votre question, avec vos propres mots.",
+askName: "Quel est votre nom ?",
+askContact: "Et comment l'équipe de Daniel peut-elle vous joindre : un e-mail ou un numéro WhatsApp ?",
+ready: "Votre message est prêt. Choisissez comment il parvient à king :",
+wa: "Envoyer par WhatsApp", mail: "Envoyer par e-mail",
+sent: "Merci. Une fois envoyé, king prépare votre réponse personnellement. Autre chose que je puisse faire pour vous ?",
+joinPreset: "Je souhaite rejoindre la liste d'intérêt de DanTravels."},
+es: {sub: "Atendido por king, el jefe de gabinete de Daniel.",
+greet: "Bienvenido al sitio de Daniel Mwendanga. Soy DanAI, su asistente. Pregúntame sobre el coaching, los viajes, Broken Hearts, la Casa de la Dignidad o la mentoría. Si no puedo resolver algo, llevaré tu mensaje a king, el jefe de gabinete de Daniel.",
+ph: "Escribe tu pregunta...", send: "Enviar",
+chips: ["Coaching", "Viajes DanTravels", "Broken Hearts", "Casa de la Dignidad", "Hablar con Daniel"],
+a: {
+coaching: "Daniel acompaña a personas que se están reconstruyendo: tras un divorcio, una migración, una caída profesional o financiera. El trabajo sigue su marco CDD: Claridad, Disciplina, Dirección. Todo comienza con una sesión de claridad, y la página de Coaching presenta cada oferta, con su precio, a la vista.",
+journeys: "Los viajes de DanTravels se anuncian en la página de DanTravels y en su página de Facebook en cuanto se abren. Los miembros de la lista de interés se enteran primero, antes de cualquier anuncio público. Si el viaje que esperas aún no está anunciado, únete a la lista y no te lo perderás.",
+join: "La lista de interés es el punto de partida de cada viaje. Deja tu nombre y cómo contactarte aquí en el chat, o a través de la página de Contacto, y recibirás cada anuncio de viaje primero. No hay pago ni compromiso en esta etapa.",
+briefing: "Antes de cada salida, cada viajero recibe un briefing preparado para ese destino: vuelos, hoteles, museos y lugares que valen el tiempo, restaurantes locales y cómo moverse en el lugar. Viajas preparado, sin adivinar.",
+who: "Miembros, clientes y socios viajan con DanTravels, en grupos pequeños, guiados por un conocimiento local. Los viajes están pensados para sanar y para devolver, no para consumir un lugar.",
+broken: "Broken Hearts Association es una comunidad gratuita fundada por Daniel para personas que ya cayeron y se están levantando: apoyo entre pares, y una sala donde nadie tiene que fingir ser fuerte. Su página explica cómo unirse a la sala.",
+dignity: "La Casa de la Dignidad es la iniciativa de Daniel sobre el sinhogarismo y la reforma de los refugios, nacida de su propia temporada en un refugio en Washington, DC: la dignidad primero, siempre. Su página cuenta la historia.",
+mentorship: "A través de Mentors Global Legacy, personas con experiencia ofrecen voluntariamente su conocimiento a una generación en ascenso. La página de Mentoría muestra cómo se unen mentores y mentorados.",
+book: "El botón dorado Reservar una llamada, en la parte superior de cada página, abre la agenda de Daniel para una llamada de descubrimiento gratuita. Si prefieres escribir primero, usa la página de Contacto, o deja tu mensaje aquí y lo llevaré a king.",
+contact: "Puedes escribir a Daniel a daniel@danielmwendanga.com, o a través de la página de Contacto. Los mensajes dejados aquí, en el chat, se llevan a king, su jefe de gabinete.",
+price: "Los precios se publican a la vista, en la página de cada oferta o viaje, y nunca doy cifras en el chat, para que nadie reciba nunca un número equivocado. Únete a la lista de interés para los viajes, o abre la página de Coaching para las ofertas de coaching.",
+daniel: "Daniel Mwendanga es coach de vida y profesional humanitario, con base en Washington, DC. Estas páginas son sus casas: el coaching, Broken Hearts, la Casa de la Dignidad, DanTravels y la mentoría. Su historia está en la página Sobre mí."},
+fallback: "Esa es para un humano, y la llevaré a king, el jefe de gabinete de Daniel, junto con tu nombre y cómo contactarte. Recibirás una respuesta personal. Primero, ¿cómo te llamas?",
+askQ: "Cuéntame tu pregunta, con tus propias palabras.",
+askName: "¿Cómo te llamas?",
+askContact: "¿Y cómo puede contactarte el equipo de Daniel: un correo o un número de WhatsApp?",
+ready: "Tu mensaje está listo. Elige cómo llega a king:",
+wa: "Enviar por WhatsApp", mail: "Enviar por correo",
+sent: "Gracias. Una vez enviado, king prepara tu respuesta personalmente. ¿Algo más en lo que pueda ayudarte?",
+joinPreset: "Quisiera unirme a la lista de interés de DanTravels."}
+};
+var danaiState = null, danaiGreeted = false, danaiSent = false;
+function danaiLang() { try { return localStorage.getItem("dm_lang") || "en"; } catch (e) { return "en"; } }
+function danaiL() { return DANAI_L[danaiLang()] || DANAI_L.en; }
+function danaiAdd(text, who) { var m = document.getElementById("danaiMsgs"); var d = document.createElement("div"); d.className = "danai-msg " + who; d.textContent = text; m.appendChild(d); m.scrollTop = m.scrollHeight; return d; }
+function danaiBot(t) { return danaiAdd(t, "bot"); }
+function danaiChips(L) { var c = document.getElementById("danaiChips"); c.innerHTML = ""; L.chips.forEach(function (label, idx) { var b = document.createElement("button"); b.type = "button"; b.textContent = label; b.onclick = function () { danaiChip(idx); }; c.appendChild(b); }); }
+function danaiOpen() { var p = document.getElementById("danaiPanel"); if (!p) return; p.classList.add("open"); var fb = document.getElementById("danaiFab"); fb.classList.add("seen"); fb.style.display = "none"; var L = danaiL(); document.getElementById("danaiSub").textContent = L.sub; document.getElementById("danaiInput").placeholder = L.ph; document.getElementById("danaiSend").textContent = L.send; danaiChips(L); if (!danaiGreeted) { danaiGreeted = true; danaiBot(L.greet); } var inp = document.getElementById("danaiInput"); if (inp) inp.focus(); }
+function danaiClose() { document.getElementById("danaiPanel").classList.remove("open"); document.getElementById("danaiFab").style.display = "block"; }
+function danaiChip(idx) { var L = danaiL(); if (idx === 0) { danaiBot(L.a.coaching); } else if (idx === 1) { danaiBot(L.a.journeys); } else if (idx === 2) { danaiBot(L.a.broken); } else if (idx === 3) { danaiBot(L.a.dignity); } else if (idx === 4) { danaiState = { step: "q", q: "" }; danaiBot(L.askQ); } }
+function danaiMatch(t) { t = " " + t.toLowerCase() + " "; function has() { for (var i = 0; i < arguments.length; i++) { if (t.indexOf(arguments[i]) >= 0) return true; } return false; }
+  if (has("price", "cost", "prix", "precio", "combien", "cuesta", "tarif", " pay", "pago")) return "price";
+  if (has("join", " list", "interest", "inscri", "lista", "intérêt", "interés", "interes", "rejoindre", "unirme", "sign up", "register", "registr")) return "join";
+  if (has("book", " call", "appointment", "réserver", "reserver", "reservar", "calendly", "rendez-vous", "cita", "discovery")) return "book";
+  if (has("coach", "clarity", "rebuild", "divorce", "cdd", "session", "sesión", "sesion", "claridad", "clarté", "reconstru")) return "coaching";
+  if (has("broken", "heart", "cœur", "coeur", "corazón", "corazon", "association", "asociación")) return "broken";
+  if (has("dignity", "dignité", "dignidad", "homeless", "shelter", "sans-abri", "refugio", "sin hogar", "sinhogar")) return "dignity";
+  if (has("mentor", "legacy")) return "mentorship";
+  if (has("briefing", "hotel", "flight", "museum", "avion", "vuelo", "musée", "museo", "prépar", "prepar")) return "briefing";
+  if (has("journey", "trip", "travel", "voyage", "viaje", "viajar", "prochain", "próximo", "proximo", "destination", "destino", "when", "quand", "cuándo", "cuando", " next")) return "journeys";
+  if (has("who", "qui ", "quién", "quien", "group", "groupe", "grupo", "alone", "seul", "solo")) return "who";
+  if (has("contact", "email", "phone", "téléphone", "teléfono", "telefono", "write", "écrire", "escribir")) return "contact";
+  if (has("daniel", "king")) return "daniel";
+  return null; }
+function danaiReady(L, st) { var msg = "DanAI (danielmwendanga.com)\nName: " + (st.name || "") + "\nContact: " + (st.contact || "") + "\nMessage: " + (st.q || ""); var d = danaiBot(L.ready); var wa = document.createElement("a"); wa.className = "danai-send"; wa.textContent = L.wa; wa.target = "_blank"; wa.href = "https://wa.me/12024391448?text=" + encodeURIComponent(msg); var ml = document.createElement("a"); ml.className = "danai-send"; ml.textContent = L.mail; ml.href = "mailto:daniel@danielmwendanga.com?subject=" + encodeURIComponent("DanAI - danielmwendanga.com") + "&body=" + encodeURIComponent(msg); var done = function () { if (!danaiSent) { danaiSent = true; danaiBot(L.sent); } }; wa.onclick = done; ml.onclick = done; d.appendChild(document.createElement("br")); d.appendChild(wa); d.appendChild(ml); var m = document.getElementById("danaiMsgs"); m.scrollTop = m.scrollHeight; }
+function danaiSubmit(ev) { ev.preventDefault(); var inp = document.getElementById("danaiInput"); var text = inp.value.trim(); if (!text) return false; inp.value = ""; danaiAdd(text, "me"); var L = danaiL();
+  if (danaiState) { if (danaiState.step === "q") { danaiState.q = text; danaiState.step = "name"; danaiBot(L.askName); } else if (danaiState.step === "name") { danaiState.name = text; danaiState.step = "contact"; danaiBot(L.askContact); } else if (danaiState.step === "contact") { danaiState.contact = text; danaiReady(L, danaiState); danaiState = null; } return false; }
+  var k = danaiMatch(text);
+  if (k === "join") { danaiBot(L.a.join); danaiState = { step: "name", q: L.joinPreset }; danaiBot(L.askName); }
+  else if (k) { danaiBot(L.a[k]); }
+  else { danaiState = { step: "name", q: text }; danaiBot(L.fallback); }
+  return false; }
+window.addEventListener("load", function () { try { if (!sessionStorage.getItem("danaiWelcomed")) { sessionStorage.setItem("danaiWelcomed", "1"); setTimeout(danaiOpen, 1500); } } catch (e) {} });
+</script>
+
+
+
+
+</body>
+</html>

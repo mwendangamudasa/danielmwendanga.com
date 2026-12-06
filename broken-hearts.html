@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Broken Hearts Association — Daniel Mwendanga</title>
+<meta name="description" content="Daniel Mwendanga is a life coach and humanitarian professional in Washington, DC. Coaching, Broken Hearts Association, House of Dignity, DanTravels and Mentors Global Legacy."/>
+<style>
+:root{--dark:#0A1A40;--navy:#0F2660;--navy2:#1B3A8A;--gold:#C9A84C;--gold2:#e0be6a;--cream:#F9F7F2;--ink:#1c1c28;--gray:#5a5e6e;--line:#e4ddc9;--paper:#ffffff}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,'Times New Roman',serif;}
+html{scroll-behavior:smooth;}
+body{color:var(--ink);background:var(--paper);line-height:1.75;font-size:17px;}
+img{max-width:100%;}
+a{color:var(--navy);}
+.wrap{max-width:1120px;margin:0 auto;padding:0 5%;}
+.lang-block{display:none;}
+.lang-block.on{display:block;}
+/* LANGUAGE BAR */
+.langbar{background:var(--dark);border-bottom:1px solid rgba(201,168,76,.25);padding:7px 5%;display:flex;justify-content:flex-end;align-items:center;gap:4px;position:relative;z-index:60;}
+.langbar .lbl{color:rgba(255,255,255,.45);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;margin-right:10px;}
+.lb{background:transparent;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.6);padding:4px 15px;font-size:.74rem;letter-spacing:.12em;cursor:pointer;}
+.lb.active{background:var(--gold);color:var(--dark);border-color:var(--gold);font-weight:bold;}
+.lb:hover:not(.active){color:#fff;border-color:rgba(255,255,255,.6);}
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(10,26,64,.98);border-bottom:1px solid rgba(201,168,76,.3);}
+.ni{display:flex;align-items:center;justify-content:space-between;min-height:66px;max-width:1400px;margin:0 auto;padding:0 5%;}
+.logo{color:#fff;font-size:1.25rem;letter-spacing:.03em;text-decoration:none;white-space:nowrap;}
+.logo b{color:var(--gold);font-weight:normal;}
+.nl{display:flex;gap:1rem;list-style:none;align-items:center;flex-wrap:nowrap;}
+.nl a{color:rgba(255,255,255,.82);text-decoration:none;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;}
+.nl a:hover{color:var(--gold);}
+.nl .cta{background:var(--gold);color:var(--dark);padding:9px 18px;font-weight:bold;}
+.nl .cta:hover{color:var(--dark);background:var(--gold2);}
+.navcta{background:var(--gold);color:var(--dark);padding:9px 18px;font-weight:bold;text-decoration:none;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;}
+.navcta:hover{background:var(--gold2);color:var(--dark);}
+.menubtn{display:none;background:transparent;border:1px solid rgba(201,168,76,.6);color:#fff;padding:9px 18px;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;align-items:center;gap:9px;}
+.menubtn:hover{border-color:var(--gold);color:var(--gold);}
+.menubtn .mb-ic{font-size:1rem;line-height:1;color:var(--gold);}
+@media (max-width:1320px){
+  .menubtn{display:inline-flex;}
+  .nl{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;background:#0A1A40;border-bottom:1px solid rgba(201,168,76,.3);padding:.4rem 5% 1rem;max-height:calc(100vh - 66px);overflow-y:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box;}
+  nav.open .nl{display:flex;}
+  .nl li{border-top:1px solid rgba(255,255,255,.07);}
+  .nl a{display:block;padding:.85rem .2rem;font-size:.85rem;}
+  .ni{padding:0 4%;}
+  .logo{font-size:1.02rem;}
+  .menubtn{padding:8px 12px;font-size:.7rem;}
+  .navcta{padding:9px 12px;font-size:.7rem;}
+}
+/* HERO */
+.hero{background:var(--dark);color:#fff;padding:84px 0 70px;}
+.hero-grid{display:grid;grid-template-columns:1.55fr .85fr;gap:56px;align-items:center;}
+.kicker{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem;}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:normal;line-height:1.08;margin-bottom:.4rem;}
+.hero .role{font-size:clamp(1rem,2vw,1.25rem);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:1.4rem;}
+.rule{width:64px;height:2px;background:var(--gold);margin:1.2rem 0;}
+.hero .tagline{font-size:clamp(1.35rem,2.6vw,1.9rem);font-style:italic;line-height:1.45;margin-bottom:1.4rem;color:rgba(255,255,255,.95);}
+.hero p{color:rgba(255,255,255,.78);max-width:620px;margin-bottom:1rem;}
+.btns{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.8rem;}
+.btn{display:inline-block;padding:14px 30px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:2px solid var(--gold);}
+.btn.solid{background:var(--gold);color:var(--dark);font-weight:bold;}
+.btn.solid:hover{background:var(--gold2);border-color:var(--gold2);}
+.btn.line{color:#fff;border-color:rgba(255,255,255,.4);}
+.btn.line:hover{border-color:#fff;}
+.btn.dark{color:var(--navy);border-color:var(--navy);}
+.btn.dark:hover{background:var(--navy);color:#fff;}
+.btn.goldfill{background:var(--gold);color:var(--dark);font-weight:bold;border-color:var(--gold);}
+.portrait{aspect-ratio:3/4;background:linear-gradient(165deg,var(--navy2) 0%,var(--navy) 45%,var(--dark) 100%);border:1px solid rgba(201,168,76,.55);position:relative;}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;}
+.portrait .cap{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1.4rem 1.3rem;background:linear-gradient(to top,rgba(10,26,64,.95),rgba(10,26,64,0));text-align:center;}
+.portrait .cap .nm{color:#fff;font-size:1.2rem;}
+.portrait .cap .rl{color:var(--gold);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;margin-top:4px;}
+/* PHOTO BANDS */
+.photoband{padding:0;}
+.photoband figure{max-width:1120px;margin:0 auto;padding:0 5%;}
+.photoband img{width:100%;height:auto;display:block;}
+.credit{font-size:.74rem;color:var(--gray);font-style:italic;padding:.5rem 0 0;}
+.credit a{color:var(--gray);}
+/* SECTIONS */
+section{padding:84px 0;}
+.alt{background:var(--cream);}
+.darksec{background:var(--navy);color:#fff;}
+.darksec p{color:rgba(255,255,255,.8);}
+.darksec h2,.darksec h3{color:#fff;}
+.stag{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:#8a6d1f;font-weight:bold;margin-bottom:.9rem;}
+.darksec .stag{color:var(--gold);}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:normal;color:var(--navy);line-height:1.2;margin-bottom:1.2rem;}
+h3{font-size:1.35rem;font-weight:normal;color:var(--navy);margin-bottom:.6rem;}
+p{margin-bottom:1.05rem;color:#33333f;}
+.lede{font-size:1.14rem;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:start;}
+.two.wide{grid-template-columns:1.25fr .9fr;}
+figure.photo img{width:100%;display:block;border:1px solid var(--line);}
+blockquote{border-left:3px solid var(--gold);padding:.4rem 0 .4rem 1.4rem;font-style:italic;font-size:1.15rem;color:var(--navy);margin:1.6rem 0;}
+.darksec blockquote{color:#fff;}
+/* CDD */
+.cdd{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);border:1px solid var(--line);margin:2rem 0;}
+.cdd div{background:#fff;padding:2rem 1.8rem;}
+.cdd .big{font-size:2.6rem;color:var(--gold);line-height:1;}
+.cdd h3{margin:.5rem 0 .4rem;letter-spacing:.06em;}
+.cdd p{font-size:.95rem;margin:0;}
+a.cdd-link{color:var(--navy);text-decoration:none;border-bottom:2px solid var(--gold);font-weight:bold;}
+a.cdd-link:hover{color:#8a6d1f;}
+.cdd-invite{text-align:center;font-size:1.15rem;margin:1.8rem 0 2.4rem;}
+.cdd-invite a{letter-spacing:.05em;}
+/* DOORS */
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:2rem;}
+.door{border:1px solid var(--line);border-top:3px solid var(--gold);background:#fff;padding:2rem;}
+.door p{font-size:.97rem;margin:0;}
+/* SERVICES */
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;margin-top:2rem;}
+.card{border:1px solid var(--line);background:#fff;padding:2.2rem;display:flex;flex-direction:column;}
+.card .tier{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:#8a6d1f;font-weight:bold;}
+.card h3{font-size:1.5rem;margin:.4rem 0;}
+.price{font-size:2rem;color:var(--navy);margin:.2rem 0 .8rem;}
+.card p{font-size:.97rem;flex:1;}
+.card .btn{margin-top:1.2rem;text-align:center;}
+/* WHO LIST */
+.who{list-style:none;margin:1.4rem 0;border-top:1px solid var(--line);}
+.who li{padding:.95rem .2rem;border-bottom:1px solid var(--line);font-size:1.02rem;}
+.promise{font-size:1.2rem;font-style:italic;color:var(--navy);margin-top:1.6rem;}
+/* BHA */
+.covenant{border:2px solid var(--gold);background:#fff;padding:2rem 2.2rem;margin:1.8rem 0;}
+.covenant h3{margin-bottom:.5rem;}
+.themes{font-style:italic;color:var(--navy);font-size:1.05rem;text-align:center;padding:1.2rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:1.6rem 0;}
+.crisis{border-left:3px solid var(--navy);background:#fff;padding:1.2rem 1.5rem;margin:1.6rem 0;font-size:.97rem;}
+/* VISION */
+.vision{list-style:none;counter-reset:v;margin:1.6rem 0;}
+.vision li{counter-increment:v;padding:1.1rem 0 1.1rem 3.4rem;position:relative;border-bottom:1px solid var(--line);}
+.vision li::before{content:counter(v);position:absolute;left:0;top:.85rem;font-size:1.7rem;color:var(--gold);}
+.vision b{color:var(--navy);}
+/* CALENDAR */
+.cal{border:1px solid var(--line);background:#fff;margin:1.8rem 0;}
+.cal .row{display:grid;grid-template-columns:220px 1fr;border-bottom:1px solid var(--line);}
+.cal .row:last-child{border-bottom:none;}
+.cal .k{padding:1rem 1.3rem;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:#8a6d1f;font-weight:bold;border-right:1px solid var(--line);}
+.cal .v{padding:1rem 1.3rem;font-size:.97rem;}
+.danai{border:1px dashed var(--gold);padding:1.6rem 1.8rem;margin:1.8rem 0;background:#fff;}
+/* CONTACT + FOOTER */
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:54px;align-items:start;}
+footer{background:var(--dark);color:rgba(255,255,255,.65);padding:52px 0 34px;border-top:1px solid rgba(201,168,76,.3);}
+footer .brand{color:#fff;font-size:1.3rem;}
+footer .brand b{color:var(--gold);font-weight:normal;}
+footer p{color:rgba(255,255,255,.6);margin-bottom:.4rem;}
+footer .fine{font-size:.8rem;color:rgba(255,255,255,.4);border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;margin-top:1.6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;}
+@media(max-width:900px){
+  .hero-grid,.two,.two.wide,.contact-grid{grid-template-columns:1fr;}
+  .cdd,.svc,.doors{grid-template-columns:1fr;}
+  /* header nav stays hidden inside the MENU at this width too: no .nl/.ni override here (fix 2026-11-21) */
+  .portrait{max-width:340px;}
+  .cal .row{grid-template-columns:1fr;}
+  .cal .k{border-right:none;padding-bottom:0;}
+}
+
+/* WHO IS IN THE ROOM: artistic colour cards (Daniel, 2026-11-01) */
+.who.room{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:.9rem;border-top:none;margin:1.6rem 0;}
+.who.room li{--c:#8A3324;background:#ffffff;border-bottom:none;border-left:5px solid var(--c);background:linear-gradient(135deg,color-mix(in srgb,var(--c) 15%,#F9F7F2),color-mix(in srgb,var(--c) 6%,#ffffff));padding:1rem 1.1rem;border-radius:10px;font-size:1rem;line-height:1.55;color:#2b2b36;box-shadow:0 1px 3px rgba(28,28,40,.08);transition:transform .25s ease,box-shadow .25s ease;}
+.who.room li:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(28,28,40,.15);}
+.who.room li:nth-child(1){--c:#8A3324;}.who.room li:nth-child(2){--c:#1F6F6B;}.who.room li:nth-child(3){--c:#7A4A8C;}.who.room li:nth-child(4){--c:#A67C00;}.who.room li:nth-child(5){--c:#2E5E4E;}.who.room li:nth-child(6){--c:#37598C;}.who.room li:nth-child(7){--c:#9C3848;}.who.room li:nth-child(8){--c:#5B6236;}.who.room li:nth-child(9){--c:#81426A;}.who.room li:nth-child(10){--c:#20605E;}.who.room li:nth-child(11){--c:#A0522D;}.who.room li:nth-child(12){--c:#4A4E8F;}.who.room li:nth-child(13){--c:#8C6A1D;}.who.room li:nth-child(14){--c:#33658A;}.who.room li:nth-child(15){--c:#6D3B47;}.who.room li:nth-child(16){--c:#48742F;}.who.room li:nth-child(17){--c:#7B4B94;}
+
+/* DOORS BAND at first opening (Daniel, 2026-11-01) */
+.doorsband{background:#F9F7F2;border-bottom:1px solid #e4ddc9;padding:2.4rem 0 2.6rem;}
+.doorsband .wrap{max-width:1120px;margin:0 auto;padding:0 5%;}
+.dbkick{font-size:clamp(1.05rem,2.4vw,1.35rem);text-align:center;color:#0F2660;font-style:italic;margin-bottom:1.5rem;}
+.dbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.8rem;}
+.dbcard{display:block;text-decoration:none;border-top:5px solid var(--c);background:#ffffff;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 16%,#ffffff),color-mix(in srgb,var(--c) 6%,#ffffff));border-radius:10px;padding:1rem 1rem 1.1rem;box-shadow:0 1px 3px rgba(28,28,40,.08);transition:transform .25s ease,box-shadow .25s ease;}
+.dbcard:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(28,28,40,.15);}
+.dbname{display:block;font-size:1.02rem;line-height:1.35;color:#1c1c28;margin-bottom:.35rem;}
+.dbwh{display:block;font-size:.88rem;line-height:1.45;color:#5a5e6e;font-style:italic;}
+
+/* HOUSES BAND + FOOTER LINKS (multi-page restructure 2026-11-05) */
+.housesband{background:var(--cream);border-top:1px solid var(--line);padding:56px 0 64px;}
+.housesband .dbkick{text-align:center;}
+.flinks{margin:20px 0 6px;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;}
+.flinks a{color:rgba(255,255,255,.75);text-decoration:none;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;}
+.flinks a:hover{color:var(--gold);}
+section{scroll-margin-top:84px;}
+/* PHOTOS INSIDE THE TEXT (About story, 2026-11-05) */
+.storyflow{overflow:hidden;}
+.photo.intext{float:right;width:340px;max-width:46%;margin:.35rem 0 1.1rem 1.7rem;}
+.photo.intext.left{float:left;margin:.35rem 1.7rem 1.1rem 0;}
+@media (max-width:720px){.photo.intext,.photo.intext.left{float:none;width:100%;max-width:100%;margin:1.2rem 0;}}
+/* DANIEL'S OWN PHOTOS (2026-11-05) */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:1.8rem 0 .4rem;}
+.duo .photo{margin:0;}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:1.4rem 0;}
+.gal figure{margin:0;}
+.gal img{width:100%;height:220px;object-fit:cover;display:block;border:1px solid var(--line);}
+@media (max-width:640px){.duo{grid-template-columns:1fr;}}
+.dbtitle{font-size:2rem;color:#0A1A40;margin:0 0 1.6rem;font-weight:normal;}
+/* BRAND LOGOS (Daniel's order, 2026-11-09) */
+.logo{display:inline-flex;align-items:center;gap:.6rem;}
+.brandmark{height:46px;width:46px;border-radius:10px;object-fit:cover;display:block;}
+.bha-emblem{text-align:center;padding:.6rem 0 1.2rem;}
+.bha-emblem img{width:230px;max-width:62vw;height:auto;border-radius:20px;display:inline-block;}
+/* MOBILE MENU, OVERLAY PANEL (fix 2026-11-21): the page links stay hidden inside the menu.
+   Closed by default. When opened, the list drops as a solid panel fixed under the header
+   bar and covers everything below it, so the reader never sees the page through the menu. */
+@media (max-width:1320px){
+  .nl{position:fixed;top:66px;left:0;right:0;bottom:0;max-height:none;height:calc(100dvh - 66px);overflow-y:auto;z-index:60;}
+}
+/* HEADER NAME STACK (Daniel's proposal, 2026-11-21): on menu widths the surname drops
+   under the first name, so the name never runs into the MENU button. */
+.logoname br{display:none;}
+@media (max-width:1320px){
+  .logoname br{display:inline;}
+  .logoname{line-height:1.12;}
+}
+/* JOURNAL (daily website publishing, Daniel's directive 2026-11-09) */
+.jdate{color:var(--gray);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:1.2rem;}
+.jcard{border:1px solid var(--line);background:var(--cream);padding:1.6rem 1.8rem;margin:1.2rem 0;}
+.jcard h3{font-size:1.5rem;font-weight:normal;color:var(--dark);margin:.2rem 0 .6rem;}
+.jcard h3 a{color:inherit;text-decoration:none;}
+.jcard h3 a:hover{color:var(--navy2);}
+.jcard .jdate{margin-bottom:.6rem;}
+.jback{display:inline-block;margin-top:1.6rem;color:var(--navy2);}
+.article p{margin-bottom:1.15rem;}
+</style>
+<link rel="icon" type="image/png" href="assets/daniel-mwendanga-personal-logo-v1.png"/>
+</head>
+<body>
+
+<div class="langbar"><span class="lbl">Language</span><button class="lb" data-setlang="en">EN</button><button class="lb" data-setlang="fr">FR</button><button class="lb" data-setlang="es">ES</button></div>
+
+<div class="lang-block" data-lang="en">
+<nav><div class="ni">
+  <a class='logo' href='/'><img class="brandmark" src="assets/daniel-mwendanga-personal-logo-v1.png" alt="Daniel Mwendanga logo"/><span class="logoname">Daniel <br/><b>Mwendanga</b></span></a>
+  <button class="menubtn" type="button" aria-expanded="false">MENU <span class="mb-ic">&#9776;</span></button>
+  <ul class="nl">
+    <li><a href='/'>Home</a></li>
+    <li><a href='/about'>About</a></li>
+    <li><a href='/coaching'>Coaching</a></li>
+    <li><a href='/broken-hearts'>Broken Hearts Association</a></li>
+    <li><a href='/house-of-dignity'>House of Dignity</a></li>
+    <li><a href='/dantravels'>DanTravels</a></li>
+    <li><a href='/mentorship'>Mentorship</a></li>
+    <li><a href='/journal'>Journal</a></li><li><a href='/contact'>Contact</a></li>
+    
+  </ul>
+  <a class="cta navcta" href="https://calendly.com/mwendangamudasa/30min" target="_blank" rel="noopener">Book a Call</a>
+</div></nav>
+<section id="broken-hearts-en"><div class="wrap">
+  <div class="bha-emblem"><img src="assets/bha-logo-v1.png" alt="Broken Hearts Association logo"/></div>
+  <div class="stag">Broken Hearts Association</div>
+  <h2>A safe place for people carrying what nobody sees</h2>
+  <p class="lede">Broken Hearts Association is a free community I founded for people grieving from any of life's challenges. Broken Hearts is not for people who might fall. It is for people who already have, and who are getting back up. Not only the death of someone you love. Grief also lives in a divorce, in a burnout, in a job that poisons you slowly, in unemployment, in a broken relationship, and in a family divided against itself over inheritance after a father dies. If it broke your heart, it belongs here.</p>
+  <figure class="photo" style="margin:1.8rem 0;"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/004_Sunrise_at_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-004_Sunrise_at_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg" alt="Sunrise over the Serengeti, a lone acacia tree against a golden sky"/><figcaption class="credit">Sunrise over the Serengeti, the light that comes back after the longest night. Photo: Giles Laurent, via <a href="https://commons.wikimedia.org/wiki/File:004_Sunrise_at_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 4.0.</figcaption></figure>
+  <div class="covenant">
+    <h3>The rule of this house</h3>
+    <p>What is said in the circle stays in the circle. Nobody's situation is traded, repeated, or carried outside. I know why this rule matters. I know of women who suffered for years with nobody to talk to, because the people around them trade in other people's pain. That ends here. Here, your story is safe.</p>
+    <p style="margin:0;">Nobody is asked to talk before they are ready. Listening is full participation.</p>
+  </div>
+  <h3>How the circles work</h3>
+  <p>We meet in small peer circles, in person and online, in English and French. Every circle follows the same simple rhythm: we open together, we take one theme, we listen more than we speak, and we close by turning toward one question: where do you want to be next?</p>
+  <p>That last question is the heart of this association. We are not therapists, and this is not therapy. We do not stay in the past. We acknowledge it, we honor what was lost, and then we help each other face forward, because a life is rebuilt facing forward.</p>
+  <div class="themes">A season of circles walks through themes in plain words: Is This Normal? &middot; Anger &middot; Regrets &middot; Stuck &middot; What Do I Live For Now? &middot; The First Step Forward.</div>
+  <h3>Who is in the room</h3>
+  <ul class="who room">
+    <li>People whose marriage has ended in divorce or separation.</li>
+    <li>People who have lost someone they love: a husband, a wife, a parent, a child, a brother or a sister.</li>
+    <li>People who lost their home when the mortgage could no longer be paid.</li>
+    <li>People who lost a car, or what they owned, to debt.</li>
+    <li>People carrying loans and debts that never seem to end.</li>
+    <li>People who lost their job, or were pushed out of it.</li>
+    <li>People whose business collapsed.</li>
+    <li>People burned out by work that took everything and gave nothing back.</li>
+    <li>People who left a toxic workplace, or were broken by one.</li>
+    <li>People carrying a marriage alone while the other has already gone in their heart.</li>
+    <li>People betrayed by someone they trusted.</li>
+    <li>People whose family is divided over inheritance after a death.</li>
+    <li>People facing serious illness, their own or the illness of someone they love.</li>
+    <li>People fighting addiction in the family, their own or a loved one's.</li>
+    <li>People who migrated and lost their footing in a new country.</li>
+    <li>People who retired and lost the role that gave their days meaning.</li>
+    <li>People who are simply tired of carrying it all alone.</li>
+  </ul>
+  <a class="cta navcta" href="https://calendly.com/mwendangamudasa/30min" target="_blank" rel="noopener">Book a Call</a>
+  <p>You do not need to qualify. If you are carrying it, you belong.</p>
+  <div class="crisis">Broken Hearts Association is a peer community, not a medical or therapy service. If you are in crisis or thinking of harming yourself and you are in the United States, call or text <b>988</b> at any hour. Reaching out is strength, not shame.</div>
+  <h3>Join us</h3>
+  <p>The community is free. Write to me through the contact section and tell me, in one line, what you are carrying. I will answer personally, and we will find your circle.</p>
+  <div class="btns"><a class='btn dark' href='/contact'>Write to Me</a></div>
+</div></section>
+<footer><div class="wrap">
+  <div class="brand">Daniel <b>Mwendanga</b></div>
+  <p>Strategic Reconstruction Coaching</p>
+  <p>From where you are, to where you belong.</p>
+  <div class="flinks"><a href='/'>Home</a><a href='/about'>About</a><a href='/coaching'>Coaching</a><a href='/broken-hearts'>Broken Hearts Association</a><a href='/house-of-dignity'>House of Dignity</a><a href='/dantravels'>DanTravels</a><a href='/mentorship'>Mentorship</a><a href='/journal'>Journal</a><a href='/contact'>Contact</a><a href='/media-and-speaking'>Media and Speaking</a></div>
+  <div class="fine"><span>&copy; 2026 <strong>Daniel Mwendanga</strong>. All rights reserved.</span><span>Washington, DC, USA</span></div>
+</div></footer>
+</div>
+
+<div class="lang-block" data-lang="fr">
+<nav><div class="ni">
+  <a class='logo' href='/'><img class="brandmark" src="assets/daniel-mwendanga-personal-logo-v1.png" alt="Daniel Mwendanga logo"/><span class="logoname">Daniel <br/><b>Mwendanga</b></span></a>
+  <button class="menubtn" type="button" aria-expanded="false">MENU <span class="mb-ic">&#9776;</span></button>
+  <ul class="nl">
+    <li><a href='/'>Accueil</a></li>
+    <li><a href='/about'>À propos</a></li>
+    <li><a href='/coaching'>Coaching</a></li>
+    <li><a href='/broken-hearts'>Broken Hearts Association</a></li>
+    <li><a href='/house-of-dignity'>House of Dignity</a></li>
+    <li><a href='/dantravels'>DanTravels</a></li>
+    <li><a href='/mentorship'>Mentorat</a></li>
+    <li><a href='/journal'>Journal</a></li><li><a href='/contact'>Contact</a></li>
+    
+  </ul>
+</div></nav>
+<section id="broken-hearts-fr"><div class="wrap">
+  <div class="bha-emblem"><img src="assets/bha-logo-v1.png" alt="Broken Hearts Association logo"/></div>
+  <div class="stag">Broken Hearts Association</div>
+  <h2>Un lieu sûr pour les personnes qui portent ce que personne ne voit</h2>
+  <p class="lede">Broken Hearts Association est une communauté gratuite que j'ai fondée pour les personnes en deuil face à n'importe quel défi de la vie. Broken Hearts n'est pas pour les personnes qui pourraient tomber. Il est pour les personnes qui sont déjà tombées, et qui se relèvent. Pas seulement la mort d'un être aimé. Le chagrin vit aussi dans un divorce, dans un épuisement, dans un emploi qui vous empoisonne lentement, dans le chômage, dans une relation brisée, et dans une famille divisée contre elle-même autour d'un héritage après la mort d'un père. Si cela vous a brisé le cœur, cela a sa place ici.</p>
+  <figure class="photo" style="margin:1.8rem 0;"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/004_Sunrise_at_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-004_Sunrise_at_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg" alt="Lever de soleil sur le Serengeti, un acacia solitaire dans un ciel doré"/><figcaption class="credit">Lever de soleil sur le Serengeti, la lumière qui revient après la nuit la plus longue. Photo : Giles Laurent, via <a href="https://commons.wikimedia.org/wiki/File:004_Sunrise_at_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 4.0.</figcaption></figure>
+  <div class="covenant">
+    <h3>La règle de cette maison</h3>
+    <p>Ce qui se dit dans le cercle reste dans le cercle. La situation de personne n'est échangée, répétée, ni portée à l'extérieur. Je sais pourquoi cette règle compte. Je connais des femmes qui ont souffert pendant des années sans personne à qui parler, parce que les personnes autour d'elles font commerce de la douleur des autres. Ici, cela s'arrête. Ici, votre histoire est en sécurité.</p>
+    <p style="margin:0;">Personne n'est obligé de parler avant d'être prêt. Écouter est une participation à part entière.</p>
+  </div>
+  <h3>Comment fonctionnent les cercles</h3>
+  <p>Nous nous réunissons en petits cercles de pairs, en personne et en ligne, en anglais et en français. Chaque cercle suit le même rythme simple : nous ouvrons ensemble, nous prenons un thème, nous écoutons plus que nous ne parlons, et nous fermons en nous tournant vers une question : où voulez-vous être ensuite ?</p>
+  <p>Cette dernière question est le cœur de cette association. Nous ne sommes pas des thérapeutes, et ceci n'est pas une thérapie. Nous ne restons pas dans le passé. Nous le reconnaissons, nous honorons ce qui a été perdu, puis nous nous aidons les uns les autres à regarder devant, parce qu'une vie se reconstruit en regardant devant.</p>
+  <div class="themes">Une saison de cercles traverse des thèmes en mots simples : Est-ce normal ? &middot; Colère &middot; Regrets &middot; Coincé &middot; Pour quoi je vis maintenant ? &middot; Le premier pas en avant.</div>
+  <h3>Qui est dans la pièce</h3>
+  <ul class="who room">
+    <li>Des personnes dont le mariage s'est terminé par un divorce ou une séparation.</li>
+    <li>Des personnes qui ont perdu un être cher : un mari, une femme, un parent, un enfant, un frère ou une sœur.</li>
+    <li>Des personnes qui ont perdu leur maison lorsque l'hypothèque ne pouvait plus être payée.</li>
+    <li>Des personnes qui ont perdu une voiture, ou ce qu'elles possédaient, à cause des dettes.</li>
+    <li>Des personnes qui portent des prêts et des dettes qui ne semblent jamais finir.</li>
+    <li>Des personnes qui ont perdu leur emploi, ou qui en ont été poussées dehors.</li>
+    <li>Des personnes dont l'entreprise s'est effondrée.</li>
+    <li>Des personnes épuisées par un travail qui a tout pris et n'a rien rendu.</li>
+    <li>Des personnes qui ont quitté un lieu de travail toxique, ou qui ont été brisées par l'un d'eux.</li>
+    <li>Des personnes qui portent leur mariage seules pendant que l'autre est déjà parti dans son cœur.</li>
+    <li>Des personnes trahies par quelqu'un en qui elles avaient confiance.</li>
+    <li>Des personnes dont la famille est divisée autour d'un héritage après un décès.</li>
+    <li>Des personnes confrontées à une maladie grave, la leur ou celle d'un être cher.</li>
+    <li>Des personnes qui luttent contre l'addiction dans la famille, la leur ou celle d'un proche.</li>
+    <li>Des personnes qui ont migré et ont perdu pied dans un nouveau pays.</li>
+    <li>Des personnes qui ont pris leur retraite et ont perdu le rôle qui donnait un sens à leurs journées.</li>
+    <li>Des personnes qui sont simplement fatiguées de tout porter seules.</li>
+  </ul>
+  <p>Vous n'avez pas à vous qualifier. Si vous le portez, vous avez votre place.</p>
+  <div class="crisis">Broken Hearts Association est une communauté de pairs, pas un service médical ou thérapeutique. Si vous êtes en crise ou pensez à vous faire du mal et que vous êtes aux États-Unis, appelez ou envoyez un message au <b>988</b>, à toute heure. Demander de l'aide est une force, pas une honte.</div>
+  <h3>Rejoignez-nous</h3>
+  <p>La communauté est gratuite. Écrivez-moi par la section contact et dites-moi, en une ligne, ce que vous portez. Je répondrai personnellement, et nous trouverons votre cercle.</p>
+  <div class="btns"><a class='btn dark' href='/contact'>Écrivez-moi</a></div>
+</div></section>
+<footer><div class="wrap">
+  <div class="brand">Daniel <b>Mwendanga</b></div>
+  <p>Strategic Reconstruction Coaching</p>
+  <p>De là où vous êtes, vers là où est votre place.</p>
+  <div class="flinks"><a href='/'>Accueil</a><a href='/about'>À propos</a><a href='/coaching'>Coaching</a><a href='/broken-hearts'>Broken Hearts Association</a><a href='/house-of-dignity'>House of Dignity</a><a href='/dantravels'>DanTravels</a><a href='/mentorship'>Mentorat</a><a href='/journal'>Journal</a><a href='/contact'>Contact</a><a href='/media-and-speaking'>Médias et conférences</a></div>
+  <div class="fine"><span>&copy; 2026 <strong>Daniel Mwendanga</strong>. Tous droits réservés.</span><span>Washington, DC, États-Unis</span></div>
+</div></footer>
+</div>
+
+<div class="lang-block" data-lang="es">
+<nav><div class="ni">
+  <a class='logo' href='/'><img class="brandmark" src="assets/daniel-mwendanga-personal-logo-v1.png" alt="Daniel Mwendanga logo"/><span class="logoname">Daniel <br/><b>Mwendanga</b></span></a>
+  <button class="menubtn" type="button" aria-expanded="false">MENÚ <span class="mb-ic">&#9776;</span></button>
+  <ul class="nl">
+    <li><a href='/'>Inicio</a></li>
+    <li><a href='/about'>Sobre mí</a></li>
+    <li><a href='/coaching'>Coaching</a></li>
+    <li><a href='/broken-hearts'>Broken Hearts Association</a></li>
+    <li><a href='/house-of-dignity'>House of Dignity</a></li>
+    <li><a href='/dantravels'>DanTravels</a></li>
+    <li><a href='/mentorship'>Mentoría</a></li>
+    <li><a href='/journal'>Diario</a></li><li><a href='/contact'>Contacto</a></li>
+    
+  </ul>
+</div></nav>
+<section id="broken-hearts-es"><div class="wrap">
+  <div class="bha-emblem"><img src="assets/bha-logo-v1.png" alt="Broken Hearts Association logo"/></div>
+  <div class="stag">Broken Hearts Association</div>
+  <h2>Un lugar seguro para las personas que cargan lo que nadie ve</h2>
+  <p class="lede">Broken Hearts Association es una comunidad gratuita que fundé para personas que atraviesan el duelo por cualquiera de los desafíos de la vida. Broken Hearts no es para las personas que podrían caer. Es para las personas que ya han caído, y que se están levantando. No solo la muerte de alguien a quien amas. El dolor también vive en un divorcio, en un agotamiento, en un empleo que te envenena lentamente, en el desempleo, en una relación rota, y en una familia dividida contra sí misma por una herencia tras la muerte de un padre. Si te rompió el corazón, pertenece aquí.</p>
+  <figure class="photo" style="margin:1.8rem 0;"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/004_Sunrise_at_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-004_Sunrise_at_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg" alt="Amanecer sobre el Serengueti, una acacia solitaria en un cielo dorado"/><figcaption class="credit">Amanecer sobre el Serengueti, la luz que vuelve después de la noche más larga. Foto: Giles Laurent, vía <a href="https://commons.wikimedia.org/wiki/File:004_Sunrise_at_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 4.0.</figcaption></figure>
+  <div class="covenant">
+    <h3>La regla de esta casa</h3>
+    <p>Lo que se dice en el círculo se queda en el círculo. La situación de nadie se intercambia, se repite, ni se lleva fuera. Sé por qué importa esta regla. Conozco mujeres que sufrieron durante años sin nadie con quien hablar, porque las personas a su alrededor comercian con el dolor de los demás. Aquí eso termina. Aquí, tu historia está segura.</p>
+    <p style="margin:0;">A nadie se le pide hablar antes de estar listo. Escuchar es participación completa.</p>
+  </div>
+  <h3>Cómo funcionan los círculos</h3>
+  <p>Nos reunimos en pequeños círculos de pares, en persona y en línea, en inglés y en francés. Cada círculo sigue el mismo ritmo sencillo: abrimos juntos, tomamos un tema, escuchamos más de lo que hablamos, y cerramos volviéndonos hacia una pregunta: ¿dónde quieres estar después?</p>
+  <p>Esa última pregunta es el corazón de esta asociación. No somos terapeutas, y esto no es terapia. No nos quedamos en el pasado. Lo reconocemos, honramos lo que se perdió, y luego nos ayudamos unos a otros a mirar hacia adelante, porque una vida se reconstruye mirando hacia adelante.</p>
+  <div class="themes">Una temporada de círculos recorre temas en palabras sencillas: ¿Esto es normal? &middot; Ira &middot; Arrepentimientos &middot; Estancado &middot; ¿Para qué vivo ahora? &middot; El primer paso adelante.</div>
+  <h3>Quién está en la sala</h3>
+  <ul class="who room">
+    <li>Personas cuyo matrimonio ha terminado en divorcio o separación.</li>
+    <li>Personas que han perdido a alguien a quien aman: un esposo, una esposa, un padre o una madre, un hijo, un hermano o una hermana.</li>
+    <li>Personas que perdieron su casa cuando la hipoteca ya no pudo pagarse.</li>
+    <li>Personas que perdieron un automóvil, o lo que poseían, por las deudas.</li>
+    <li>Personas que cargan préstamos y deudas que nunca parecen terminar.</li>
+    <li>Personas que perdieron su empleo, o fueron empujadas fuera de él.</li>
+    <li>Personas cuyo negocio se derrumbó.</li>
+    <li>Personas agotadas por un trabajo que lo tomó todo y no devolvió nada.</li>
+    <li>Personas que dejaron un lugar de trabajo tóxico, o fueron quebradas por uno.</li>
+    <li>Personas que cargan un matrimonio en soledad mientras el otro ya se fue en su corazón.</li>
+    <li>Personas traicionadas por alguien en quien confiaban.</li>
+    <li>Personas cuya familia está dividida por una herencia después de una muerte.</li>
+    <li>Personas que enfrentan una enfermedad grave, la suya propia o la de alguien a quien aman.</li>
+    <li>Personas que luchan contra la adicción en la familia, la suya propia o la de un ser querido.</li>
+    <li>Personas que migraron y perdieron el equilibrio en un nuevo país.</li>
+    <li>Personas que se jubilaron y perdieron el papel que daba sentido a sus días.</li>
+    <li>Personas que simplemente están cansadas de cargarlo todo en soledad.</li>
+  </ul>
+  <p>No necesitas calificar. Si lo estás cargando, perteneces.</p>
+  <div class="crisis">Broken Hearts Association es una comunidad de pares, no un servicio médico ni terapéutico. Si estás en crisis o pensando en hacerte daño y te encuentras en los Estados Unidos, llama o envía un mensaje al <b>988</b> a cualquier hora. Pedir ayuda es fortaleza, no vergüenza.</div>
+  <h3>Únete a nosotros</h3>
+  <p>La comunidad es gratuita. Escríbeme a través de la sección de contacto y dime, en una línea, qué estás cargando. Responderé personalmente, y encontraremos tu círculo.</p>
+  <div class="btns"><a class='btn dark' href='/contact'>Escríbeme</a></div>
+</div></section>
+<footer><div class="wrap">
+  <div class="brand">Daniel <b>Mwendanga</b></div>
+  <p>Strategic Reconstruction Coaching</p>
+  <p>Desde donde estás, hacia donde perteneces.</p>
+  <div class="flinks"><a href='/'>Inicio</a><a href='/about'>Sobre mí</a><a href='/coaching'>Coaching</a><a href='/broken-hearts'>Broken Hearts Association</a><a href='/house-of-dignity'>House of Dignity</a><a href='/dantravels'>DanTravels</a><a href='/mentorship'>Mentoría</a><a href='/journal'>Diario</a><a href='/contact'>Contacto</a><a href='/media-and-speaking'>Medios y conferencias</a></div>
+  <div class="fine"><span>&copy; 2026 <strong>Daniel Mwendanga</strong>. Todos los derechos reservados.</span><span>Washington, DC, EE. UU.</span></div>
+</div></footer>
+</div>
+
+<script>
+function setLang(l){
+  if(['en','fr','es'].indexOf(l)<0){l='en';}
+  var blocks=document.querySelectorAll('.lang-block');
+  for(var i=0;i<blocks.length;i++){blocks[i].classList.toggle('on',blocks[i].getAttribute('data-lang')===l);}
+  var btns=document.querySelectorAll('[data-setlang]');
+  for(var j=0;j<btns.length;j++){btns[j].classList.toggle('active',btns[j].getAttribute('data-setlang')===l);}
+  document.documentElement.setAttribute('lang',l);
+  try{localStorage.setItem('dm_lang',l);}catch(e){}
+}
+document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';
+  try{saved=localStorage.getItem('dm_lang')||'en';}catch(e){}
+  setLang(saved);
+  var btns=document.querySelectorAll('[data-setlang]');
+  for(var i=0;i<btns.length;i++){btns[i].addEventListener('click',function(){setLang(this.getAttribute('data-setlang'));window.scrollTo(0,0);});}
+  var mbtns=document.querySelectorAll('.menubtn');
+  for(var m=0;m<mbtns.length;m++){mbtns[m].addEventListener('click',function(){
+    var nav=this.closest('nav');var open=nav.classList.toggle('open');
+    this.setAttribute('aria-expanded',open?'true':'false');
+    document.body.style.overflow=open?'hidden':'';
+  });}
+  var nlinks=document.querySelectorAll('.nl a');
+  for(var n=0;n<nlinks.length;n++){nlinks[n].addEventListener('click',function(){
+    var nav=this.closest('nav');nav.classList.remove('open');
+    document.body.style.overflow='';
+    var b=nav.querySelector('.menubtn');if(b){b.setAttribute('aria-expanded','false');}
+  });}
+});
+</script>
+<style>
+#danaiFab{position:fixed;right:18px;bottom:18px;z-index:998;background:#C9A227;color:#0A1A40;border:1px solid #0A1A40;padding:.45rem 1.1rem .45rem .5rem;border-radius:999px;display:flex;align-items:center;gap:.55rem;font-family:Georgia,serif;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 4px 18px rgba(10,26,64,.35);}
+#danaiPanel{position:fixed;right:18px;bottom:18px;z-index:999;width:380px;max-width:calc(100vw - 20px);height:560px;max-height:calc(100vh - 40px);background:#fff;border:1px solid #0A1A40;box-shadow:0 10px 40px rgba(10,26,64,.4);display:none;flex-direction:column;font-family:Georgia,serif;}
+#danaiPanel.open{display:flex;}
+.danai-head{background:#0A1A40;color:#fff;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:flex-start;}
+.danai-head strong{font-size:1.15rem;display:block;}
+.danai-head span{font-size:.78rem;color:#cfd8ee;display:block;margin-top:.15rem;}
+.danai-x{background:none;border:none;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer;padding:0 0 0 1rem;}
+#danaiMsgs{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem;background:#f7f5ef;}
+.danai-msg{max-width:85%;padding:.6rem .8rem;font-size:.92rem;line-height:1.45;border:1px solid #ddd6c4;}
+.danai-msg.bot{background:#fff;align-self:flex-start;}
+.danai-msg.me{background:#0A1A40;color:#fff;align-self:flex-end;}
+.danai-send{display:inline-block;margin:.3rem .3rem 0 0;background:#C9A227;color:#0A1A40;padding:.45rem .8rem;font-weight:bold;font-size:.85rem;text-decoration:none;border:1px solid #0A1A40;}
+#danaiChips{display:flex;flex-wrap:wrap;gap:.4rem;padding:.6rem .8rem;border-top:1px solid #ddd6c4;background:#fff;}
+#danaiChips button{background:#fff;border:1px solid #0A1A40;color:#0A1A40;padding:.35rem .7rem;font-family:Georgia,serif;font-size:.82rem;cursor:pointer;}
+#danaiChips button:hover{background:#C9A227;}
+#danaiForm{display:flex;border-top:1px solid #0A1A40;}
+#danaiInput{flex:1;border:none;padding:.75rem;font-family:Georgia,serif;font-size:.95rem;outline:none;}
+#danaiSend{background:#0A1A40;color:#fff;border:none;padding:0 1.1rem;font-family:Georgia,serif;font-weight:bold;cursor:pointer;}
+@media (max-width:640px){#danaiPanel{right:10px;bottom:10px;}}
+@keyframes danaiPulse{0%{box-shadow:0 4px 18px rgba(10,26,64,.35),0 0 0 0 rgba(201,162,39,.55);}70%{box-shadow:0 4px 18px rgba(10,26,64,.35),0 0 0 16px rgba(201,162,39,0);}100%{box-shadow:0 4px 18px rgba(10,26,64,.35),0 0 0 0 rgba(201,162,39,0);}}
+#danaiFab{animation:danaiPulse 2.2s ease-out infinite;}
+#danaiFab.seen{animation:none;}
+@keyframes danaiBreathe{0%,100%{transform:scale(1);}50%{transform:scale(1.08);}}
+#danaiFab img{animation:danaiBreathe 3s ease-in-out infinite;}
+.danai-head img{animation:danaiBreathe 4.5s ease-in-out infinite;}
+@media (prefers-reduced-motion: reduce){#danaiFab,#danaiFab img,.danai-head img{animation:none;}}
+
+</style>
+<button id="danaiFab" type="button" onclick="danaiOpen()"><img src="danai-avatar.png" alt="" style="width:32px;height:32px;display:block;border-radius:50%;"/>DanAI</button>
+<div id="danaiPanel" role="dialog" aria-label="DanAI">
+  <div class="danai-head"><img src="danai-avatar.png" alt="" style="width:40px;height:40px;display:block;margin-right:.7rem;border-radius:50%;"/><div style="flex:1;"><strong>DanAI</strong><span id="danaiSub"></span></div><button type="button" class="danai-x" onclick="danaiClose()" aria-label="Close">&times;</button></div>
+  <div id="danaiMsgs"></div>
+  <div id="danaiChips"></div>
+  <form id="danaiForm" onsubmit="return danaiSubmit(event)"><input id="danaiInput" autocomplete="off"/><button type="submit" id="danaiSend"></button></form>
+</div>
+<script>
+var DANAI_L = {
+en: {sub: "Looked after by king, Daniel's chief of staff.",
+greet: "Welcome to Daniel Mwendanga's website. I am DanAI, his assistant. Ask me anything about the coaching, the journeys, Broken Hearts, the House of Dignity, or mentorship. If I cannot settle it, I will carry your message to king, Daniel's chief of staff.",
+ph: "Write your question...", send: "Send",
+chips: ["Coaching", "DanTravels journeys", "Broken Hearts", "House of Dignity", "Talk to Daniel"],
+a: {
+coaching: "Daniel coaches people who are rebuilding: after divorce, migration, a career or financial fall. The work follows his CDD framework: Clarity, Discipline, Direction. It begins with a Clarity Session, and the Coaching page carries every offer, with its price, in the open.",
+journeys: "DanTravels journeys are announced on the DanTravels page and on its Facebook page as they open. Members of the interest list hear first, before any public announcement. If a journey you hope for is not announced yet, join the list and you will not miss it.",
+join: "The interest list is how every journey begins. Leave your name and how to reach you here in the chat, or through the Contact page, and you will receive each journey announcement first. There is no payment and no obligation at this stage.",
+briefing: "Before each departure, every traveler receives a briefing prepared for that destination: flights, hotels, museums and sites worth the time, local restaurants, and how to move locally. You travel prepared, not guessing.",
+who: "Members, clients and partners travel with DanTravels, in small groups, led with local knowledge. The journeys are built to heal and to give back, not to consume a place.",
+broken: "The Broken Hearts Association is a free community Daniel founded for people who have already fallen and are getting back up: peer support, and a room where no one has to perform strength. Its page explains how to join the room.",
+dignity: "The House of Dignity is Daniel's initiative on homelessness and shelter reform, born from his own season in a Washington, DC shelter: dignity first, always. Its page tells the story.",
+mentorship: "Through Mentors Global Legacy, experienced people volunteer what they know to a rising generation. The Mentorship page shows how mentors and mentees join.",
+book: "The gold Book a Call button at the top of every page opens Daniel's calendar for a free discovery call. If you prefer to write first, use the Contact page, or leave your message here and I will carry it to king.",
+contact: "You can write to Daniel at daniel@danielmwendanga.com, or through the Contact page. Messages left here in the chat are carried to king, his chief of staff.",
+price: "Prices are published in the open, on the page of each offer or journey, and I never quote figures in chat, so that no one is ever promised a wrong number. Join the interest list for journeys, or open the Coaching page for the coaching offers.",
+daniel: "Daniel Mwendanga is a life coach and humanitarian professional based in Washington, DC. These pages are his houses: the coaching practice, Broken Hearts, the House of Dignity, DanTravels, and the mentorship. His own story is on the About page."},
+fallback: "That one is for a human, and I will carry it to king, Daniel's chief of staff, together with your name and how to reach you. You will receive a personal answer. First, what is your name?",
+askQ: "Tell me your question, in your own words.",
+askName: "What is your name?",
+askContact: "And how can Daniel's team reach you: an email or a WhatsApp number?",
+ready: "Your message is ready. Choose how it travels to king:",
+wa: "Send by WhatsApp", mail: "Send by email",
+sent: "Thank you. Once you send it, king prepares your answer personally. Is there anything else I can help with?",
+joinPreset: "I would like to join the DanTravels interest list."},
+fr: {sub: "Suivi par king, le chef de cabinet de Daniel.",
+greet: "Bienvenue sur le site de Daniel Mwendanga. Je suis DanAI, son assistant. Posez-moi vos questions sur le coaching, les voyages, Broken Hearts, la Maison de la Dignité ou le mentorat. Si je ne peux pas régler quelque chose, je porterai votre message à king, le chef de cabinet de Daniel.",
+ph: "Écrivez votre question...", send: "Envoyer",
+chips: ["Coaching", "Voyages DanTravels", "Broken Hearts", "Maison de la Dignité", "Parler à Daniel"],
+a: {
+coaching: "Daniel accompagne des personnes qui se reconstruisent : après un divorce, une migration, une chute professionnelle ou financière. Le travail suit son cadre CDD : Clarté, Discipline, Direction. Tout commence par une session de clarté, et la page Coaching présente chaque offre, avec son prix, au grand jour.",
+journeys: "Les voyages DanTravels sont annoncés sur la page DanTravels et sur sa page Facebook dès leur ouverture. Les membres de la liste d'intérêt sont informés en premier, avant toute annonce publique. Si le voyage que vous espérez n'est pas encore annoncé, rejoignez la liste et vous ne le manquerez pas.",
+join: "La liste d'intérêt est le point de départ de chaque voyage. Laissez votre nom et un moyen de vous joindre ici dans le chat, ou via la page Contact, et vous recevrez chaque annonce de voyage en premier. Il n'y a ni paiement ni engagement à ce stade.",
+briefing: "Avant chaque départ, chaque voyageur reçoit un briefing préparé pour cette destination : vols, hôtels, musées et lieux qui valent le temps, restaurants locaux, et comment se déplacer sur place. Vous voyagez préparé, sans deviner.",
+who: "Les membres, clients et partenaires voyagent avec DanTravels, en petits groupes, guidés par une connaissance du terrain. Ces voyages sont pensés pour guérir et pour redonner, pas pour consommer un lieu.",
+broken: "Broken Hearts Association est une communauté gratuite fondée par Daniel pour les personnes qui sont déjà tombées et qui se relèvent : un soutien entre pairs, et une pièce où personne ne doit jouer les forts. Sa page explique comment rejoindre la pièce.",
+dignity: "La Maison de la Dignité est l'initiative de Daniel sur le sans-abrisme et la réforme des refuges, née de sa propre saison dans un refuge à Washington, DC : la dignité d'abord, toujours. Sa page raconte l'histoire.",
+mentorship: "À travers Mentors Global Legacy, des personnes d'expérience offrent bénévolement leur savoir à une génération qui monte. La page Mentorat montre comment mentors et mentorés rejoignent.",
+book: "Le bouton doré Réserver un appel, en haut de chaque page, ouvre l'agenda de Daniel pour un appel découverte gratuit. Si vous préférez écrire d'abord, passez par la page Contact, ou laissez votre message ici et je le porterai à king.",
+contact: "Vous pouvez écrire à Daniel à daniel@danielmwendanga.com, ou via la page Contact. Les messages laissés ici, dans le chat, sont portés à king, son chef de cabinet.",
+price: "Les prix sont publiés au grand jour, sur la page de chaque offre ou voyage, et je ne donne jamais de chiffres dans le chat, pour que personne ne reçoive jamais un nombre erroné. Rejoignez la liste d'intérêt pour les voyages, ou ouvrez la page Coaching pour les offres de coaching.",
+daniel: "Daniel Mwendanga est coach de vie et professionnel humanitaire, basé à Washington, DC. Ces pages sont ses maisons : le coaching, Broken Hearts, la Maison de la Dignité, DanTravels et le mentorat. Son histoire est sur la page À propos."},
+fallback: "Celle-ci est pour un humain, et je la porterai à king, le chef de cabinet de Daniel, avec votre nom et un moyen de vous joindre. Vous recevrez une réponse personnelle. D'abord, quel est votre nom ?",
+askQ: "Dites-moi votre question, avec vos propres mots.",
+askName: "Quel est votre nom ?",
+askContact: "Et comment l'équipe de Daniel peut-elle vous joindre : un e-mail ou un numéro WhatsApp ?",
+ready: "Votre message est prêt. Choisissez comment il parvient à king :",
+wa: "Envoyer par WhatsApp", mail: "Envoyer par e-mail",
+sent: "Merci. Une fois envoyé, king prépare votre réponse personnellement. Autre chose que je puisse faire pour vous ?",
+joinPreset: "Je souhaite rejoindre la liste d'intérêt de DanTravels."},
+es: {sub: "Atendido por king, el jefe de gabinete de Daniel.",
+greet: "Bienvenido al sitio de Daniel Mwendanga. Soy DanAI, su asistente. Pregúntame sobre el coaching, los viajes, Broken Hearts, la Casa de la Dignidad o la mentoría. Si no puedo resolver algo, llevaré tu mensaje a king, el jefe de gabinete de Daniel.",
+ph: "Escribe tu pregunta...", send: "Enviar",
+chips: ["Coaching", "Viajes DanTravels", "Broken Hearts", "Casa de la Dignidad", "Hablar con Daniel"],
+a: {
+coaching: "Daniel acompaña a personas que se están reconstruyendo: tras un divorcio, una migración, una caída profesional o financiera. El trabajo sigue su marco CDD: Claridad, Disciplina, Dirección. Todo comienza con una sesión de claridad, y la página de Coaching presenta cada oferta, con su precio, a la vista.",
+journeys: "Los viajes de DanTravels se anuncian en la página de DanTravels y en su página de Facebook en cuanto se abren. Los miembros de la lista de interés se enteran primero, antes de cualquier anuncio público. Si el viaje que esperas aún no está anunciado, únete a la lista y no te lo perderás.",
+join: "La lista de interés es el punto de partida de cada viaje. Deja tu nombre y cómo contactarte aquí en el chat, o a través de la página de Contacto, y recibirás cada anuncio de viaje primero. No hay pago ni compromiso en esta etapa.",
+briefing: "Antes de cada salida, cada viajero recibe un briefing preparado para ese destino: vuelos, hoteles, museos y lugares que valen el tiempo, restaurantes locales y cómo moverse en el lugar. Viajas preparado, sin adivinar.",
+who: "Miembros, clientes y socios viajan con DanTravels, en grupos pequeños, guiados por un conocimiento local. Los viajes están pensados para sanar y para devolver, no para consumir un lugar.",
+broken: "Broken Hearts Association es una comunidad gratuita fundada por Daniel para personas que ya cayeron y se están levantando: apoyo entre pares, y una sala donde nadie tiene que fingir ser fuerte. Su página explica cómo unirse a la sala.",
+dignity: "La Casa de la Dignidad es la iniciativa de Daniel sobre el sinhogarismo y la reforma de los refugios, nacida de su propia temporada en un refugio en Washington, DC: la dignidad primero, siempre. Su página cuenta la historia.",
+mentorship: "A través de Mentors Global Legacy, personas con experiencia ofrecen voluntariamente su conocimiento a una generación en ascenso. La página de Mentoría muestra cómo se unen mentores y mentorados.",
+book: "El botón dorado Reservar una llamada, en la parte superior de cada página, abre la agenda de Daniel para una llamada de descubrimiento gratuita. Si prefieres escribir primero, usa la página de Contacto, o deja tu mensaje aquí y lo llevaré a king.",
+contact: "Puedes escribir a Daniel a daniel@danielmwendanga.com, o a través de la página de Contacto. Los mensajes dejados aquí, en el chat, se llevan a king, su jefe de gabinete.",
+price: "Los precios se publican a la vista, en la página de cada oferta o viaje, y nunca doy cifras en el chat, para que nadie reciba nunca un número equivocado. Únete a la lista de interés para los viajes, o abre la página de Coaching para las ofertas de coaching.",
+daniel: "Daniel Mwendanga es coach de vida y profesional humanitario, con base en Washington, DC. Estas páginas son sus casas: el coaching, Broken Hearts, la Casa de la Dignidad, DanTravels y la mentoría. Su historia está en la página Sobre mí."},
+fallback: "Esa es para un humano, y la llevaré a king, el jefe de gabinete de Daniel, junto con tu nombre y cómo contactarte. Recibirás una respuesta personal. Primero, ¿cómo te llamas?",
+askQ: "Cuéntame tu pregunta, con tus propias palabras.",
+askName: "¿Cómo te llamas?",
+askContact: "¿Y cómo puede contactarte el equipo de Daniel: un correo o un número de WhatsApp?",
+ready: "Tu mensaje está listo. Elige cómo llega a king:",
+wa: "Enviar por WhatsApp", mail: "Enviar por correo",
+sent: "Gracias. Una vez enviado, king prepara tu respuesta personalmente. ¿Algo más en lo que pueda ayudarte?",
+joinPreset: "Quisiera unirme a la lista de interés de DanTravels."}
+};
+var danaiState = null, danaiGreeted = false, danaiSent = false;
+function danaiLang() { try { return localStorage.getItem("dm_lang") || "en"; } catch (e) { return "en"; } }
+function danaiL() { return DANAI_L[danaiLang()] || DANAI_L.en; }
+function danaiAdd(text, who) { var m = document.getElementById("danaiMsgs"); var d = document.createElement("div"); d.className = "danai-msg " + who; d.textContent = text; m.appendChild(d); m.scrollTop = m.scrollHeight; return d; }
+function danaiBot(t) { return danaiAdd(t, "bot"); }
+function danaiChips(L) { var c = document.getElementById("danaiChips"); c.innerHTML = ""; L.chips.forEach(function (label, idx) { var b = document.createElement("button"); b.type = "button"; b.textContent = label; b.onclick = function () { danaiChip(idx); }; c.appendChild(b); }); }
+function danaiOpen() { var p = document.getElementById("danaiPanel"); if (!p) return; p.classList.add("open"); var fb = document.getElementById("danaiFab"); fb.classList.add("seen"); fb.style.display = "none"; var L = danaiL(); document.getElementById("danaiSub").textContent = L.sub; document.getElementById("danaiInput").placeholder = L.ph; document.getElementById("danaiSend").textContent = L.send; danaiChips(L); if (!danaiGreeted) { danaiGreeted = true; danaiBot(L.greet); } var inp = document.getElementById("danaiInput"); if (inp) inp.focus(); }
+function danaiClose() { document.getElementById("danaiPanel").classList.remove("open"); document.getElementById("danaiFab").style.display = "block"; }
+function danaiChip(idx) { var L = danaiL(); if (idx === 0) { danaiBot(L.a.coaching); } else if (idx === 1) { danaiBot(L.a.journeys); } else if (idx === 2) { danaiBot(L.a.broken); } else if (idx === 3) { danaiBot(L.a.dignity); } else if (idx === 4) { danaiState = { step: "q", q: "" }; danaiBot(L.askQ); } }
+function danaiMatch(t) { t = " " + t.toLowerCase() + " "; function has() { for (var i = 0; i < arguments.length; i++) { if (t.indexOf(arguments[i]) >= 0) return true; } return false; }
+  if (has("price", "cost", "prix", "precio", "combien", "cuesta", "tarif", " pay", "pago")) return "price";
+  if (has("join", " list", "interest", "inscri", "lista", "intérêt", "interés", "interes", "rejoindre", "unirme", "sign up", "register", "registr")) return "join";
+  if (has("book", " call", "appointment", "réserver", "reserver", "reservar", "calendly", "rendez-vous", "cita", "discovery")) return "book";
+  if (has("coach", "clarity", "rebuild", "divorce", "cdd", "session", "sesión", "sesion", "claridad", "clarté", "reconstru")) return "coaching";
+  if (has("broken", "heart", "cœur", "coeur", "corazón", "corazon", "association", "asociación")) return "broken";
+  if (has("dignity", "dignité", "dignidad", "homeless", "shelter", "sans-abri", "refugio", "sin hogar", "sinhogar")) return "dignity";
+  if (has("mentor", "legacy")) return "mentorship";
+  if (has("briefing", "hotel", "flight", "museum", "avion", "vuelo", "musée", "museo", "prépar", "prepar")) return "briefing";
+  if (has("journey", "trip", "travel", "voyage", "viaje", "viajar", "prochain", "próximo", "proximo", "destination", "destino", "when", "quand", "cuándo", "cuando", " next")) return "journeys";
+  if (has("who", "qui ", "quién", "quien", "group", "groupe", "grupo", "alone", "seul", "solo")) return "who";
+  if (has("contact", "email", "phone", "téléphone", "teléfono", "telefono", "write", "écrire", "escribir")) return "contact";
+  if (has("daniel", "king")) return "daniel";
+  return null; }
+function danaiReady(L, st) { var msg = "DanAI (danielmwendanga.com)\nName: " + (st.name || "") + "\nContact: " + (st.contact || "") + "\nMessage: " + (st.q || ""); var d = danaiBot(L.ready); var wa = document.createElement("a"); wa.className = "danai-send"; wa.textContent = L.wa; wa.target = "_blank"; wa.href = "https://wa.me/12024391448?text=" + encodeURIComponent(msg); var ml = document.createElement("a"); ml.className = "danai-send"; ml.textContent = L.mail; ml.href = "mailto:daniel@danielmwendanga.com?subject=" + encodeURIComponent("DanAI - danielmwendanga.com") + "&body=" + encodeURIComponent(msg); var done = function () { if (!danaiSent) { danaiSent = true; danaiBot(L.sent); } }; wa.onclick = done; ml.onclick = done; d.appendChild(document.createElement("br")); d.appendChild(wa); d.appendChild(ml); var m = document.getElementById("danaiMsgs"); m.scrollTop = m.scrollHeight; }
+function danaiSubmit(ev) { ev.preventDefault(); var inp = document.getElementById("danaiInput"); var text = inp.value.trim(); if (!text) return false; inp.value = ""; danaiAdd(text, "me"); var L = danaiL();
+  if (danaiState) { if (danaiState.step === "q") { danaiState.q = text; danaiState.step = "name"; danaiBot(L.askName); } else if (danaiState.step === "name") { danaiState.name = text; danaiState.step = "contact"; danaiBot(L.askContact); } else if (danaiState.step === "contact") { danaiState.contact = text; danaiReady(L, danaiState); danaiState = null; } return false; }
+  var k = danaiMatch(text);
+  if (k === "join") { danaiBot(L.a.join); danaiState = { step: "name", q: L.joinPreset }; danaiBot(L.askName); }
+  else if (k) { danaiBot(L.a[k]); }
+  else { danaiState = { step: "name", q: text }; danaiBot(L.fallback); }
+  return false; }
+window.addEventListener("load", function () { try { if (!sessionStorage.getItem("danaiWelcomed")) { sessionStorage.setItem("danaiWelcomed", "1"); setTimeout(danaiOpen, 1500); } } catch (e) {} });
+</script>
+
+</body>
+</html>

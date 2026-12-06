@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Media and Speaking | Daniel Mwendanga</title>
+<meta name="description" content="Media and Speaking: Daniel Mwendanga is available for interviews, panels, keynotes and podcasts. Topics, a ready-to-use bio and booking details."/>
+<style>
+:root{--dark:#0A1A40;--navy:#0F2660;--navy2:#1B3A8A;--gold:#C9A84C;--gold2:#e0be6a;--cream:#F9F7F2;--ink:#1c1c28;--gray:#5a5e6e;--line:#e4ddc9;--paper:#ffffff}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,'Times New Roman',serif;}
+html{scroll-behavior:smooth;}
+body{color:var(--ink);background:var(--paper);line-height:1.75;font-size:17px;}
+img{max-width:100%;}
+a{color:var(--navy);}
+.wrap{max-width:1120px;margin:0 auto;padding:0 5%;}
+.wrap.narrow{max-width:780px;}
+.lang-block{display:none;}
+.lang-block.on{display:block;}
+/* LANGUAGE BAR */
+.langbar{background:var(--dark);border-bottom:1px solid rgba(201,168,76,.25);padding:7px 5%;display:flex;justify-content:flex-end;align-items:center;gap:4px;position:relative;z-index:60;}
+.langbar .lbl{color:rgba(255,255,255,.45);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;margin-right:10px;}
+.lb{background:transparent;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.6);padding:4px 15px;font-size:.74rem;letter-spacing:.12em;cursor:pointer;}
+.lb.active{background:var(--gold);color:var(--dark);border-color:var(--gold);font-weight:bold;}
+.lb:hover:not(.active){color:#fff;border-color:rgba(255,255,255,.6);}
+/* NAV */
+nav{background:rgba(10,26,64,.98);border-bottom:1px solid rgba(201,168,76,.3);}
+.ni{display:flex;align-items:center;justify-content:space-between;min-height:66px;max-width:1120px;margin:0 auto;padding:0 5%;}
+.logo{color:#fff;font-size:1.25rem;letter-spacing:.03em;text-decoration:none;}
+.logo b{color:var(--gold);font-weight:normal;}
+.backnav{color:rgba(255,255,255,.82);text-decoration:none;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;}
+.backnav:hover{color:var(--gold);}
+/* PAGE HERO */
+.speech-hero{background:var(--dark);color:#fff;padding:84px 0 64px;text-align:center;}
+.kicker{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem;}
+.speech-hero h1{font-size:clamp(2.4rem,5.6vw,4rem);font-weight:normal;line-height:1.1;margin-bottom:.4rem;}
+.rule{width:64px;height:2px;background:var(--gold);margin:1.3rem auto;}
+.speech-hero .subtitle{font-size:clamp(1.05rem,2.2vw,1.35rem);font-style:italic;color:rgba(255,255,255,.9);}
+/* BODY */
+.speech{padding:70px 0 84px;}
+.speech p{font-size:1.13rem;margin-bottom:1.5rem;color:#2b2b36;}
+.speech p.beat{font-size:1.45rem;color:var(--navy);border-left:3px solid var(--gold);padding:.2rem 0 .2rem 1.2rem;margin:2.4rem 0 1.5rem;}
+.speech h2.sec{font-size:1.65rem;font-weight:normal;color:var(--navy);margin:2.6rem 0 .9rem;}
+.credit{font-size:.74rem;color:var(--gray);font-style:italic;padding:.5rem 0 1rem;}
+.credit a{color:var(--gray);}
+figure.photo img{width:100%;height:auto;display:block;border:1px solid var(--line);}
+/* PORTRAIT SLOT */
+.portraitwrap{max-width:320px;margin:2.2rem auto 2.6rem;}
+.portrait{aspect-ratio:3/4;background:linear-gradient(165deg,var(--navy2) 0%,var(--navy) 45%,var(--dark) 100%);border:1px solid rgba(201,168,76,.55);position:relative;}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;}
+.portrait .cap{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1.4rem 1.3rem;background:linear-gradient(to top,rgba(10,26,64,.95),rgba(10,26,64,0));text-align:center;}
+.portrait .cap .nm{color:#fff;font-size:1.2rem;}
+.portrait .cap .rl{color:var(--gold);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;margin-top:4px;}
+/* BIO BLOCK */
+.bioblock{border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--cream);padding:1.6rem 1.8rem;margin:1.2rem 0 2rem;}
+.bioblock p{margin-bottom:0;font-size:1.05rem;}
+/* FORMATS + BOOKING */
+.formats{font-size:1.2rem;color:var(--navy);font-style:italic;}
+.btnrow{display:flex;gap:1rem;flex-wrap:wrap;margin:1.6rem 0 .6rem;}
+.btn{display:inline-block;padding:14px 30px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:2px solid var(--gold);}
+.btn.goldfill{background:var(--gold);color:var(--dark);font-weight:bold;border-color:var(--gold);}
+.btn.goldfill:hover{background:var(--gold2);border-color:var(--gold2);}
+.btn.navyline{background:transparent;color:var(--navy);border-color:var(--navy);}
+.btn.navyline:hover{background:var(--navy);color:#fff;}
+.backline{text-align:center;margin-top:2.2rem;}
+.backline a{font-size:.95rem;letter-spacing:.05em;}
+/* FOOTER */
+footer{background:var(--dark);color:rgba(255,255,255,.65);padding:44px 0 30px;border-top:1px solid rgba(201,168,76,.3);text-align:center;}
+footer .brand{color:#fff;font-size:1.2rem;}
+footer .brand b{color:var(--gold);font-weight:normal;}
+footer a{color:rgba(255,255,255,.75);}
+footer a:hover{color:var(--gold);}
+footer .fine{font-size:.8rem;color:rgba(255,255,255,.4);margin-top:.8rem;}
+@media(max-width:900px){/* header stays one row at this width: no .ni wrap (fix 2026-11-21) */}
+.logo{display:inline-flex;align-items:center;gap:.6rem;}
+.brandmark{height:46px;width:46px;border-radius:10px;object-fit:cover;display:block;}
+
+/* MOBILE MENU, OVERLAY PANEL (fix 2026-11-21): the page links stay hidden inside the menu.
+   Closed by default. When opened, the list drops as a solid panel fixed under the header
+   bar and covers everything below it, so the reader never sees the page through the menu. */
+@media (max-width:1320px){
+  .nl{position:fixed;top:66px;left:0;right:0;bottom:0;max-height:none;height:calc(100dvh - 66px);overflow-y:auto;z-index:60;}
+}
+/* HEADER NAME STACK (Daniel's proposal, 2026-11-21): on menu widths the surname drops
+   under the first name, so the name never runs into the MENU button. */
+.logoname br{display:none;}
+@media (max-width:1320px){
+  .logoname br{display:inline;}
+  .logoname{line-height:1.12;}
+}
+</style>
+<link rel="icon" type="image/png" href="assets/daniel-mwendanga-personal-logo-v1.png"/>
+</head>
+<body>
+
+<div class="langbar"><span class="lbl">Language</span><button class="lb" data-setlang="en">EN</button><button class="lb" data-setlang="fr">FR</button><button class="lb" data-setlang="es">ES</button></div>
+
+<div class="lang-block" data-lang="en">
+<nav><div class="ni"><a class='logo' href='/'><img class="brandmark" src="assets/daniel-mwendanga-personal-logo-v1.png" alt="Daniel Mwendanga logo"/><span class="logoname">Daniel <br/><b>Mwendanga</b></span></a><a class='backnav' href='/'>Back to DanielMwendanga.com</a></div></nav>
+<header class="speech-hero"><div class="wrap">
+  <div class="kicker">Washington, DC &middot; Worldwide</div>
+  <h1>Media and Speaking</h1>
+  <div class="rule"></div>
+  <p class="subtitle">Topics, a ready bio and booking details, in one place.</p>
+</div></header>
+<main class="speech"><div class="wrap narrow">
+  <p><strong>Daniel Mwendanga</strong> is available for interviews, panels, keynotes and podcasts. He is based in Washington, DC, and works worldwide. Interviews are possible in English, French and Swahili.</p>
+  <div class="portraitwrap"><div class="portrait"><img src="daniel-portrait.jpg" alt="Daniel Mwendanga"><div class="cap"><div class="nm"><strong>Daniel Mwendanga</strong></div><div class="rl">Humanitarian Professional</div></div></div></div>
+  <figure class="photo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Downtown_Washington_DC_7th_st_and_D_st_NW.jpg/1280px-Downtown_Washington_DC_7th_st_and_D_st_NW.jpg" alt="A downtown Washington, DC street at 7th and D Streets NW"/>
+    <figcaption class="credit">Downtown Washington, DC, the city where I lived the shelter system from inside. Photo: Tony Webster, via <a href="https://commons.wikimedia.org/wiki/File:Downtown_Washington_DC_7th_st_and_D_st_NW.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY 2.0.</figcaption>
+  </figure>
+  <h2 class="sec">A ready bio for producers and editors</h2>
+  <p>Producers and editors may copy this bio exactly as written.</p>
+  <div class="bioblock">
+    <p><strong>Daniel Mwendanga</strong> is a humanitarian and security professional with 15+ years across the DRC, the Great Lakes region and South Sudan. His journey began in July 1994, when, still a young boy, he was among the civilians who received Rwandan refugees in eastern Zaire. He led TOP-SIG operations in the DRC: 38 to 170 clients, 11 to 300+ guards, and the incident rate cut from 20% to 3%. He has worked with Chemonics International, International Alert and Amentum/PAE-Macfadden. As a Supervisory Security Specialist for USAID at the U.S. Embassy in Kinshasa, he supported 750+ implementing partners and delivered HEAT training to 300+ personnel. He founded the Broken Hearts Association and House of Dignity, coaches people through Strategic Reconstruction Coaching and its CDD Framework, leads the evangelical ministry AGAPAO GLOBAL MINISTRIES, and engages with AltiMentum Global, Peace and Security Bridges and the SRM Grand Lakes &amp; Africa Network. He is fluent in English, French and Swahili.</p>
+  </div>
+  <h2 class="sec">Speaking topics</h2>
+  <p class="beat">Eastern Congo and the Great Lakes: what is really happening</p>
+  <p>Conflict analysis from the ground: the FRN and AFC/M23 context, and what it means for humanitarian actors and the region.</p>
+  <p class="beat">Inside the shelter system: homelessness, dignity and the way out</p>
+  <p><strong>Daniel Mwendanga</strong> lived 16 to 18 months in a shelter, by his own research choice, after four weeks in a hotel paid by the day and after turning down two friends who offered him their homes. House of Dignity proposes shelters as pathways to independence, with compassion and accountability together.</p>
+  <p class="beat">Humanitarian access and protection in hard places</p>
+  <p>Negotiating access, building acceptance, HEAT and crisis preparedness, drawn from more than 15 years of field operations.</p>
+  <p class="beat">Rebuilding a life after it breaks</p>
+  <p>The CDD Framework, Clarity, Discipline, Direction, for people standing at the crossroads of their lives. Suited to churches, community audiences and professional audiences alike.</p>
+  <p class="beat">Legacy and the rising generation</p>
+  <p>Mentorship, and the conviction behind it: there is no next generation. There is a rising generation, and we rise with them.</p>
+  <h2 class="sec">Formats</h2>
+  <p class="formats">Keynote, panel, television and radio interview, podcast guest, training and workshop. In person or virtual.</p>
+  <h2 class="sec">Booking and interviews</h2>
+  <p>Speaking engagements are honorarium-based. For an interview or a booking, write by email with your outlet or event, your date and your audience, or begin with a free discovery call.</p>
+  <div class="btnrow"><a class="btn navyline" href="mailto:daniel@danielmwendanga.com">Email Daniel</a><a class="btn goldfill" href="https://calendly.com/mwendangamudasa/30min" target="_blank" rel="noopener">Book a free discovery call</a></div>
+  <p class="backline"><a href='/'>Back to DanielMwendanga.com</a></p>
+</div></main>
+</div>
+
+<div class="lang-block" data-lang="fr">
+<nav><div class="ni"><a class='logo' href='/'><img class="brandmark" src="assets/daniel-mwendanga-personal-logo-v1.png" alt="Daniel Mwendanga logo"/><span class="logoname">Daniel <br/><b>Mwendanga</b></span></a><a class='backnav' href='/'>Retour à DanielMwendanga.com</a></div></nav>
+<header class="speech-hero"><div class="wrap">
+  <div class="kicker">Washington, DC &middot; Dans le monde entier</div>
+  <h1>Médias et conférences</h1>
+  <div class="rule"></div>
+  <p class="subtitle">Sujets, biographie prête à l'emploi et réservation, au même endroit.</p>
+</div></header>
+<main class="speech"><div class="wrap narrow">
+  <p><strong>Daniel Mwendanga</strong> est disponible pour des entretiens, des panels, des conférences principales et des podcasts. Il est basé à Washington, DC, et travaille dans le monde entier. Les entretiens sont possibles en anglais, en français et en swahili.</p>
+  <div class="portraitwrap"><div class="portrait"><img src="daniel-portrait.jpg" alt="Daniel Mwendanga"><div class="cap"><div class="nm"><strong>Daniel Mwendanga</strong></div><div class="rl">Professionnel humanitaire</div></div></div></div>
+  <figure class="photo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Downtown_Washington_DC_7th_st_and_D_st_NW.jpg/1280px-Downtown_Washington_DC_7th_st_and_D_st_NW.jpg" alt="Une rue du centre de Washington, DC, à l'angle de 7th et D Streets NW"/>
+    <figcaption class="credit">Le centre de Washington, DC, la ville où j'ai vécu le système des refuges de l'intérieur. Photo : Tony Webster, via <a href="https://commons.wikimedia.org/wiki/File:Downtown_Washington_DC_7th_st_and_D_st_NW.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY 2.0.</figcaption>
+  </figure>
+  <h2 class="sec">Une biographie prête à l'emploi</h2>
+  <p>Les producteurs et les rédacteurs peuvent copier cette biographie exactement telle qu'elle est écrite.</p>
+  <div class="bioblock">
+    <p><strong>Daniel Mwendanga</strong> est un professionnel de l'humanitaire et de la sécurité, avec plus de 15 ans d'expérience en RDC, dans la région des Grands Lacs et au Soudan du Sud. Son parcours a commencé en juillet 1994, alors qu'il était encore un jeune garçon, parmi les civils qui ont accueilli les réfugiés rwandais dans l'est du Zaïre. Il a dirigé les opérations de TOP-SIG en RDC : de 38 à 170 clients, de 11 à plus de 300 gardes, et un taux d'incidents ramené de 20 % à 3 %. Il a travaillé avec Chemonics International, International Alert et Amentum/PAE-Macfadden. Comme spécialiste superviseur de la sécurité pour USAID à l'ambassade des États-Unis à Kinshasa, il a soutenu plus de 750 partenaires de mise en œuvre et dispensé la formation HEAT à plus de 300 personnes. Il a fondé la Broken Hearts Association et House of Dignity, accompagne les personnes par le coaching à travers Strategic Reconstruction Coaching et son cadre CDD, dirige le ministère évangélique AGAPAO GLOBAL MINISTRIES, et s'engage avec AltiMentum Global, Peace and Security Bridges et le réseau SRM Grand Lakes &amp; Africa Network. Il parle couramment l'anglais, le français et le swahili.</p>
+  </div>
+  <h2 class="sec">Sujets de conférence</h2>
+  <p class="beat">L'Est du Congo et les Grands Lacs : ce qui se passe vraiment</p>
+  <p>Une analyse du conflit depuis le terrain : le contexte du FRN et de l'AFC/M23, et ce que cela signifie pour les acteurs humanitaires et la région.</p>
+  <p class="beat">À l'intérieur du système des refuges : sans-abrisme, dignité et la porte de sortie</p>
+  <p><strong>Daniel Mwendanga</strong> a vécu de 16 à 18 mois dans un refuge, par son propre choix de recherche, après quatre semaines dans un hôtel payé au jour le jour et après avoir refusé l'offre de deux amis qui lui proposaient leur maison. House of Dignity propose les refuges comme des chemins vers l'indépendance, avec la compassion et la responsabilité ensemble.</p>
+  <p class="beat">L'accès humanitaire et la protection dans les endroits difficiles</p>
+  <p>Négocier l'accès, construire l'acceptation, la formation HEAT et la préparation aux crises, à partir de plus de 15 ans d'opérations sur le terrain.</p>
+  <p class="beat">Reconstruire une vie après la chute</p>
+  <p>Le cadre CDD, Clarté, Discipline, Direction, pour les personnes qui se tiennent aux carrefours de leur vie. Adapté aux églises, aux publics communautaires et aux publics professionnels.</p>
+  <p class="beat">L'héritage et la génération montante</p>
+  <p>Le mentorat, et la conviction qui le porte : il n'y a pas de prochaine génération. Il y a une génération montante, et nous nous élevons avec elle.</p>
+  <h2 class="sec">Formats</h2>
+  <p class="formats">Conférence principale, panel, entretien à la télévision et à la radio, invité de podcast, formation et atelier. En personne ou en virtuel.</p>
+  <h2 class="sec">Réservations et entretiens</h2>
+  <p>Les interventions sont basées sur des honoraires. Pour un entretien ou une réservation, écrivez par courriel avec votre média ou votre événement, votre date et votre public, ou commencez par un appel découverte gratuit.</p>
+  <div class="btnrow"><a class="btn navyline" href="mailto:daniel@danielmwendanga.com">Écrire à Daniel</a><a class="btn goldfill" href="https://calendly.com/mwendangamudasa/30min" target="_blank" rel="noopener">Réserver un appel découverte gratuit</a></div>
+  <p class="backline"><a href='/'>Retour à DanielMwendanga.com</a></p>
+</div></main>
+</div>
+
+<div class="lang-block" data-lang="es">
+<nav><div class="ni"><a class='logo' href='/'><img class="brandmark" src="assets/daniel-mwendanga-personal-logo-v1.png" alt="Daniel Mwendanga logo"/><span class="logoname">Daniel <br/><b>Mwendanga</b></span></a><a class='backnav' href='/'>Volver a DanielMwendanga.com</a></div></nav>
+<header class="speech-hero"><div class="wrap">
+  <div class="kicker">Washington, DC &middot; En todo el mundo</div>
+  <h1>Medios y conferencias</h1>
+  <div class="rule"></div>
+  <p class="subtitle">Temas, biografía lista para usar y reservas, en un solo lugar.</p>
+</div></header>
+<main class="speech"><div class="wrap narrow">
+  <p><strong>Daniel Mwendanga</strong> está disponible para entrevistas, paneles, conferencias principales y podcasts. Tiene su base en Washington, DC, y trabaja en todo el mundo. Las entrevistas son posibles en inglés, francés y suajili.</p>
+  <div class="portraitwrap"><div class="portrait"><img src="daniel-portrait.jpg" alt="Daniel Mwendanga"><div class="cap"><div class="nm"><strong>Daniel Mwendanga</strong></div><div class="rl">Profesional humanitario</div></div></div></div>
+  <figure class="photo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Downtown_Washington_DC_7th_st_and_D_st_NW.jpg/1280px-Downtown_Washington_DC_7th_st_and_D_st_NW.jpg" alt="Una calle del centro de Washington, DC, en la esquina de 7th y D Streets NW"/>
+    <figcaption class="credit">El centro de Washington, DC, la ciudad donde viví el sistema de refugios desde dentro. Foto: Tony Webster, vía <a href="https://commons.wikimedia.org/wiki/File:Downtown_Washington_DC_7th_st_and_D_st_NW.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY 2.0.</figcaption>
+  </figure>
+  <h2 class="sec">Una biografía lista para usar</h2>
+  <p>Los productores y editores pueden copiar esta biografía exactamente como está escrita.</p>
+  <div class="bioblock">
+    <p><strong>Daniel Mwendanga</strong> es un profesional humanitario y de seguridad, con más de 15 años de experiencia en la RDC, la región de los Grandes Lagos y Sudán del Sur. Su recorrido comenzó en julio de 1994, cuando, siendo todavía un niño, estuvo entre los civiles que recibieron a los refugiados ruandeses en el este de Zaire. Dirigió las operaciones de TOP-SIG en la RDC: de 38 a 170 clientes, de 11 a más de 300 guardias, y una tasa de incidentes reducida del 20% al 3%. Ha trabajado con Chemonics International, International Alert y Amentum/PAE-Macfadden. Como Especialista Supervisor de Seguridad de USAID en la Embajada de los Estados Unidos en Kinshasa, apoyó a más de 750 socios implementadores e impartió la formación HEAT a más de 300 personas. Fundó la Broken Hearts Association y House of Dignity, acompaña a las personas como coach a través de Strategic Reconstruction Coaching y su Marco CDD, lidera el ministerio evangélico AGAPAO GLOBAL MINISTRIES, y colabora con AltiMentum Global, Peace and Security Bridges y la red SRM Grand Lakes &amp; Africa Network. Habla con fluidez inglés, francés y suajili.</p>
+  </div>
+  <h2 class="sec">Temas de conferencia</h2>
+  <p class="beat">El este del Congo y los Grandes Lagos: lo que realmente está pasando</p>
+  <p>Un análisis del conflicto desde el terreno: el contexto del FRN y de AFC/M23, y lo que significa para los actores humanitarios y la región.</p>
+  <p class="beat">Dentro del sistema de refugios: falta de vivienda, dignidad y la salida</p>
+  <p><strong>Daniel Mwendanga</strong> vivió de 16 a 18 meses en un refugio, por su propia decisión de investigación, después de cuatro semanas en un hotel pagado por día y después de rechazar la oferta de dos amigos que le ofrecieron sus casas. House of Dignity propone los refugios como caminos hacia la independencia, con compasión y responsabilidad juntas.</p>
+  <p class="beat">Acceso humanitario y protección en lugares difíciles</p>
+  <p>Negociar el acceso, construir la aceptación, la formación HEAT y la preparación para crisis, a partir de más de 15 años de operaciones sobre el terreno.</p>
+  <p class="beat">Reconstruir una vida después de que se rompe</p>
+  <p>El Marco CDD, Claridad, Disciplina, Dirección, para las personas que están en las encrucijadas de su vida. Adecuado para iglesias, públicos comunitarios y públicos profesionales.</p>
+  <p class="beat">Legado y la generación ascendente</p>
+  <p>La mentoría, y la convicción que la sostiene: no hay una próxima generación. Hay una generación ascendente, y ascendemos con ella.</p>
+  <h2 class="sec">Formatos</h2>
+  <p class="formats">Conferencia principal, panel, entrevista de televisión y radio, invitado de podcast, formación y taller. En persona o virtual.</p>
+  <h2 class="sec">Reservas y entrevistas</h2>
+  <p>Las intervenciones se basan en honorarios. Para una entrevista o una reserva, escribe por correo electrónico con tu medio o tu evento, tu fecha y tu público, o comienza con una llamada de descubrimiento gratuita.</p>
+  <div class="btnrow"><a class="btn navyline" href="mailto:daniel@danielmwendanga.com">Escribir a Daniel</a><a class="btn goldfill" href="https://calendly.com/mwendangamudasa/30min" target="_blank" rel="noopener">Reservar una llamada de descubrimiento gratuita</a></div>
+  <p class="backline"><a href='/'>Volver a DanielMwendanga.com</a></p>
+</div></main>
+</div>
+
+<footer><div class="wrap">
+  <div class="brand">Daniel <b>Mwendanga</b></div>
+  <p><a href='/'>DanielMwendanga.com</a> &middot; <a href='/cdd-framework'>The Speech of Life: The CDD Framework</a></p>
+  <div class="fine">&copy; 2026 <strong>Daniel Mwendanga</strong></div>
+</div></footer>
+
+<script>
+function setLang(l){
+  if(['en','fr','es'].indexOf(l)<0){l='en';}
+  var blocks=document.querySelectorAll('.lang-block');
+  for(var i=0;i<blocks.length;i++){blocks[i].classList.toggle('on',blocks[i].getAttribute('data-lang')===l);}
+  var btns=document.querySelectorAll('[data-setlang]');
+  for(var j=0;j<btns.length;j++){btns[j].classList.toggle('active',btns[j].getAttribute('data-setlang')===l);}
+  document.documentElement.setAttribute('lang',l);
+  try{localStorage.setItem('dm_lang',l);}catch(e){}
+}
+document.addEventListener('DOMContentLoaded',function(){
+  var saved='en';
+  try{saved=localStorage.getItem('dm_lang')||'en';}catch(e){}
+  setLang(saved);
+  var btns=document.querySelectorAll('[data-setlang]');
+  for(var i=0;i<btns.length;i++){btns[i].addEventListener('click',function(){setLang(this.getAttribute('data-setlang'));window.scrollTo(0,0);});}
+});
+</script>
+<style>
+#danaiFab{position:fixed;right:18px;bottom:18px;z-index:998;background:#C9A227;color:#0A1A40;border:1px solid #0A1A40;padding:.45rem 1.1rem .45rem .5rem;border-radius:999px;display:flex;align-items:center;gap:.55rem;font-family:Georgia,serif;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 4px 18px rgba(10,26,64,.35);}
+#danaiPanel{position:fixed;right:18px;bottom:18px;z-index:999;width:380px;max-width:calc(100vw - 20px);height:560px;max-height:calc(100vh - 40px);background:#fff;border:1px solid #0A1A40;box-shadow:0 10px 40px rgba(10,26,64,.4);display:none;flex-direction:column;font-family:Georgia,serif;}
+#danaiPanel.open{display:flex;}
+.danai-head{background:#0A1A40;color:#fff;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:flex-start;}
+.danai-head strong{font-size:1.15rem;display:block;}
+.danai-head span{font-size:.78rem;color:#cfd8ee;display:block;margin-top:.15rem;}
+.danai-x{background:none;border:none;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer;padding:0 0 0 1rem;}
+#danaiMsgs{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem;background:#f7f5ef;}
+.danai-msg{max-width:85%;padding:.6rem .8rem;font-size:.92rem;line-height:1.45;border:1px solid #ddd6c4;}
+.danai-msg.bot{background:#fff;align-self:flex-start;}
+.danai-msg.me{background:#0A1A40;color:#fff;align-self:flex-end;}
+.danai-send{display:inline-block;margin:.3rem .3rem 0 0;background:#C9A227;color:#0A1A40;padding:.45rem .8rem;font-weight:bold;font-size:.85rem;text-decoration:none;border:1px solid #0A1A40;}
+#danaiChips{display:flex;flex-wrap:wrap;gap:.4rem;padding:.6rem .8rem;border-top:1px solid #ddd6c4;background:#fff;}
+#danaiChips button{background:#fff;border:1px solid #0A1A40;color:#0A1A40;padding:.35rem .7rem;font-family:Georgia,serif;font-size:.82rem;cursor:pointer;}
+#danaiChips button:hover{background:#C9A227;}
+#danaiForm{display:flex;border-top:1px solid #0A1A40;}
+#danaiInput{flex:1;border:none;padding:.75rem;font-family:Georgia,serif;font-size:.95rem;outline:none;}
+#danaiSend{background:#0A1A40;color:#fff;border:none;padding:0 1.1rem;font-family:Georgia,serif;font-weight:bold;cursor:pointer;}
+@media (max-width:640px){#danaiPanel{right:10px;bottom:10px;}}
+@keyframes danaiPulse{0%{box-shadow:0 4px 18px rgba(10,26,64,.35),0 0 0 0 rgba(201,162,39,.55);}70%{box-shadow:0 4px 18px rgba(10,26,64,.35),0 0 0 16px rgba(201,162,39,0);}100%{box-shadow:0 4px 18px rgba(10,26,64,.35),0 0 0 0 rgba(201,162,39,0);}}
+#danaiFab{animation:danaiPulse 2.2s ease-out infinite;}
+#danaiFab.seen{animation:none;}
+@keyframes danaiBreathe{0%,100%{transform:scale(1);}50%{transform:scale(1.08);}}
+#danaiFab img{animation:danaiBreathe 3s ease-in-out infinite;}
+.danai-head img{animation:danaiBreathe 4.5s ease-in-out infinite;}
+@media (prefers-reduced-motion: reduce){#danaiFab,#danaiFab img,.danai-head img{animation:none;}}
+
+</style>
+<button id="danaiFab" type="button" onclick="danaiOpen()"><img src="danai-avatar.png" alt="" style="width:32px;height:32px;display:block;border-radius:50%;"/>DanAI</button>
+<div id="danaiPanel" role="dialog" aria-label="DanAI">
+  <div class="danai-head"><img src="danai-avatar.png" alt="" style="width:40px;height:40px;display:block;margin-right:.7rem;border-radius:50%;"/><div style="flex:1;"><strong>DanAI</strong><span id="danaiSub"></span></div><button type="button" class="danai-x" onclick="danaiClose()" aria-label="Close">&times;</button></div>
+  <div id="danaiMsgs"></div>
+  <div id="danaiChips"></div>
+  <form id="danaiForm" onsubmit="return danaiSubmit(event)"><input id="danaiInput" autocomplete="off"/><button type="submit" id="danaiSend"></button></form>
+</div>
+<script>
+var DANAI_L = {
+en: {sub: "Looked after by king, Daniel's chief of staff.",
+greet: "Welcome to Daniel Mwendanga's website. I am DanAI, his assistant. Ask me anything about the coaching, the journeys, Broken Hearts, the House of Dignity, or mentorship. If I cannot settle it, I will carry your message to king, Daniel's chief of staff.",
+ph: "Write your question...", send: "Send",
+chips: ["Coaching", "DanTravels journeys", "Broken Hearts", "House of Dignity", "Talk to Daniel"],
+a: {
+coaching: "Daniel coaches people who are rebuilding: after divorce, migration, a career or financial fall. The work follows his CDD framework: Clarity, Discipline, Direction. It begins with a Clarity Session, and the Coaching page carries every offer, with its price, in the open.",
+journeys: "DanTravels journeys are announced on the DanTravels page and on its Facebook page as they open. Members of the interest list hear first, before any public announcement. If a journey you hope for is not announced yet, join the list and you will not miss it.",
+join: "The interest list is how every journey begins. Leave your name and how to reach you here in the chat, or through the Contact page, and you will receive each journey announcement first. There is no payment and no obligation at this stage.",
+briefing: "Before each departure, every traveler receives a briefing prepared for that destination: flights, hotels, museums and sites worth the time, local restaurants, and how to move locally. You travel prepared, not guessing.",
+who: "Members, clients and partners travel with DanTravels, in small groups, led with local knowledge. The journeys are built to heal and to give back, not to consume a place.",
+broken: "The Broken Hearts Association is a free community Daniel founded for people who have already fallen and are getting back up: peer support, and a room where no one has to perform strength. Its page explains how to join the room.",
+dignity: "The House of Dignity is Daniel's initiative on homelessness and shelter reform, born from his own season in a Washington, DC shelter: dignity first, always. Its page tells the story.",
+mentorship: "Through Mentors Global Legacy, experienced people volunteer what they know to a rising generation. The Mentorship page shows how mentors and mentees join.",
+book: "The gold Book a Call button at the top of every page opens Daniel's calendar for a free discovery call. If you prefer to write first, use the Contact page, or leave your message here and I will carry it to king.",
+contact: "You can write to Daniel at daniel@danielmwendanga.com, or through the Contact page. Messages left here in the chat are carried to king, his chief of staff.",
+price: "Prices are published in the open, on the page of each offer or journey, and I never quote figures in chat, so that no one is ever promised a wrong number. Join the interest list for journeys, or open the Coaching page for the coaching offers.",
+daniel: "Daniel Mwendanga is a life coach and humanitarian professional based in Washington, DC. These pages are his houses: the coaching practice, Broken Hearts, the House of Dignity, DanTravels, and the mentorship. His own story is on the About page."},
+fallback: "That one is for a human, and I will carry it to king, Daniel's chief of staff, together with your name and how to reach you. You will receive a personal answer. First, what is your name?",
+askQ: "Tell me your question, in your own words.",
+askName: "What is your name?",
+askContact: "And how can Daniel's team reach you: an email or a WhatsApp number?",
+ready: "Your message is ready. Choose how it travels to king:",
+wa: "Send by WhatsApp", mail: "Send by email",
+sent: "Thank you. Once you send it, king prepares your answer personally. Is there anything else I can help with?",
+joinPreset: "I would like to join the DanTravels interest list."},
+fr: {sub: "Suivi par king, le chef de cabinet de Daniel.",
+greet: "Bienvenue sur le site de Daniel Mwendanga. Je suis DanAI, son assistant. Posez-moi vos questions sur le coaching, les voyages, Broken Hearts, la Maison de la Dignité ou le mentorat. Si je ne peux pas régler quelque chose, je porterai votre message à king, le chef de cabinet de Daniel.",
+ph: "Écrivez votre question...", send: "Envoyer",
+chips: ["Coaching", "Voyages DanTravels", "Broken Hearts", "Maison de la Dignité", "Parler à Daniel"],
+a: {
+coaching: "Daniel accompagne des personnes qui se reconstruisent : après un divorce, une migration, une chute professionnelle ou financière. Le travail suit son cadre CDD : Clarté, Discipline, Direction. Tout commence par une session de clarté, et la page Coaching présente chaque offre, avec son prix, au grand jour.",
+journeys: "Les voyages DanTravels sont annoncés sur la page DanTravels et sur sa page Facebook dès leur ouverture. Les membres de la liste d'intérêt sont informés en premier, avant toute annonce publique. Si le voyage que vous espérez n'est pas encore annoncé, rejoignez la liste et vous ne le manquerez pas.",
+join: "La liste d'intérêt est le point de départ de chaque voyage. Laissez votre nom et un moyen de vous joindre ici dans le chat, ou via la page Contact, et vous recevrez chaque annonce de voyage en premier. Il n'y a ni paiement ni engagement à ce stade.",
+briefing: "Avant chaque départ, chaque voyageur reçoit un briefing préparé pour cette destination : vols, hôtels, musées et lieux qui valent le temps, restaurants locaux, et comment se déplacer sur place. Vous voyagez préparé, sans deviner.",
+who: "Les membres, clients et partenaires voyagent avec DanTravels, en petits groupes, guidés par une connaissance du terrain. Ces voyages sont pensés pour guérir et pour redonner, pas pour consommer un lieu.",
+broken: "Broken Hearts Association est une communauté gratuite fondée par Daniel pour les personnes qui sont déjà tombées et qui se relèvent : un soutien entre pairs, et une pièce où personne ne doit jouer les forts. Sa page explique comment rejoindre la pièce.",
+dignity: "La Maison de la Dignité est l'initiative de Daniel sur le sans-abrisme et la réforme des refuges, née de sa propre saison dans un refuge à Washington, DC : la dignité d'abord, toujours. Sa page raconte l'histoire.",
+mentorship: "À travers Mentors Global Legacy, des personnes d'expérience offrent bénévolement leur savoir à une génération qui monte. La page Mentorat montre comment mentors et mentorés rejoignent.",
+book: "Le bouton doré Réserver un appel, en haut de chaque page, ouvre l'agenda de Daniel pour un appel découverte gratuit. Si vous préférez écrire d'abord, passez par la page Contact, ou laissez votre message ici et je le porterai à king.",
+contact: "Vous pouvez écrire à Daniel à daniel@danielmwendanga.com, ou via la page Contact. Les messages laissés ici, dans le chat, sont portés à king, son chef de cabinet.",
+price: "Les prix sont publiés au grand jour, sur la page de chaque offre ou voyage, et je ne donne jamais de chiffres dans le chat, pour que personne ne reçoive jamais un nombre erroné. Rejoignez la liste d'intérêt pour les voyages, ou ouvrez la page Coaching pour les offres de coaching.",
+daniel: "Daniel Mwendanga est coach de vie et professionnel humanitaire, basé à Washington, DC. Ces pages sont ses maisons : le coaching, Broken Hearts, la Maison de la Dignité, DanTravels et le mentorat. Son histoire est sur la page À propos."},
+fallback: "Celle-ci est pour un humain, et je la porterai à king, le chef de cabinet de Daniel, avec votre nom et un moyen de vous joindre. Vous recevrez une réponse personnelle. D'abord, quel est votre nom ?",
+askQ: "Dites-moi votre question, avec vos propres mots.",
+askName: "Quel est votre nom ?",
+askContact: "Et comment l'équipe de Daniel peut-elle vous joindre : un e-mail ou un numéro WhatsApp ?",
+ready: "Votre message est prêt. Choisissez comment il parvient à king :",
+wa: "Envoyer par WhatsApp", mail: "Envoyer par e-mail",
+sent: "Merci. Une fois envoyé, king prépare votre réponse personnellement. Autre chose que je puisse faire pour vous ?",
+joinPreset: "Je souhaite rejoindre la liste d'intérêt de DanTravels."},
+es: {sub: "Atendido por king, el jefe de gabinete de Daniel.",
+greet: "Bienvenido al sitio de Daniel Mwendanga. Soy DanAI, su asistente. Pregúntame sobre el coaching, los viajes, Broken Hearts, la Casa de la Dignidad o la mentoría. Si no puedo resolver algo, llevaré tu mensaje a king, el jefe de gabinete de Daniel.",
+ph: "Escribe tu pregunta...", send: "Enviar",
+chips: ["Coaching", "Viajes DanTravels", "Broken Hearts", "Casa de la Dignidad", "Hablar con Daniel"],
+a: {
+coaching: "Daniel acompaña a personas que se están reconstruyendo: tras un divorcio, una migración, una caída profesional o financiera. El trabajo sigue su marco CDD: Claridad, Disciplina, Dirección. Todo comienza con una sesión de claridad, y la página de Coaching presenta cada oferta, con su precio, a la vista.",
+journeys: "Los viajes de DanTravels se anuncian en la página de DanTravels y en su página de Facebook en cuanto se abren. Los miembros de la lista de interés se enteran primero, antes de cualquier anuncio público. Si el viaje que esperas aún no está anunciado, únete a la lista y no te lo perderás.",
+join: "La lista de interés es el punto de partida de cada viaje. Deja tu nombre y cómo contactarte aquí en el chat, o a través de la página de Contacto, y recibirás cada anuncio de viaje primero. No hay pago ni compromiso en esta etapa.",
+briefing: "Antes de cada salida, cada viajero recibe un briefing preparado para ese destino: vuelos, hoteles, museos y lugares que valen el tiempo, restaurantes locales y cómo moverse en el lugar. Viajas preparado, sin adivinar.",
+who: "Miembros, clientes y socios viajan con DanTravels, en grupos pequeños, guiados por un conocimiento local. Los viajes están pensados para sanar y para devolver, no para consumir un lugar.",
+broken: "Broken Hearts Association es una comunidad gratuita fundada por Daniel para personas que ya cayeron y se están levantando: apoyo entre pares, y una sala donde nadie tiene que fingir ser fuerte. Su página explica cómo unirse a la sala.",
+dignity: "La Casa de la Dignidad es la iniciativa de Daniel sobre el sinhogarismo y la reforma de los refugios, nacida de su propia temporada en un refugio en Washington, DC: la dignidad primero, siempre. Su página cuenta la historia.",
+mentorship: "A través de Mentors Global Legacy, personas con experiencia ofrecen voluntariamente su conocimiento a una generación en ascenso. La página de Mentoría muestra cómo se unen mentores y mentorados.",
+book: "El botón dorado Reservar una llamada, en la parte superior de cada página, abre la agenda de Daniel para una llamada de descubrimiento gratuita. Si prefieres escribir primero, usa la página de Contacto, o deja tu mensaje aquí y lo llevaré a king.",
+contact: "Puedes escribir a Daniel a daniel@danielmwendanga.com, o a través de la página de Contacto. Los mensajes dejados aquí, en el chat, se llevan a king, su jefe de gabinete.",
+price: "Los precios se publican a la vista, en la página de cada oferta o viaje, y nunca doy cifras en el chat, para que nadie reciba nunca un número equivocado. Únete a la lista de interés para los viajes, o abre la página de Coaching para las ofertas de coaching.",
+daniel: "Daniel Mwendanga es coach de vida y profesional humanitario, con base en Washington, DC. Estas páginas son sus casas: el coaching, Broken Hearts, la Casa de la Dignidad, DanTravels y la mentoría. Su historia está en la página Sobre mí."},
+fallback: "Esa es para un humano, y la llevaré a king, el jefe de gabinete de Daniel, junto con tu nombre y cómo contactarte. Recibirás una respuesta personal. Primero, ¿cómo te llamas?",
+askQ: "Cuéntame tu pregunta, con tus propias palabras.",
+askName: "¿Cómo te llamas?",
+askContact: "¿Y cómo puede contactarte el equipo de Daniel: un correo o un número de WhatsApp?",
+ready: "Tu mensaje está listo. Elige cómo llega a king:",
+wa: "Enviar por WhatsApp", mail: "Enviar por correo",
+sent: "Gracias. Una vez enviado, king prepara tu respuesta personalmente. ¿Algo más en lo que pueda ayudarte?",
+joinPreset: "Quisiera unirme a la lista de interés de DanTravels."}
+};
+var danaiState = null, danaiGreeted = false, danaiSent = false;
+function danaiLang() { try { return localStorage.getItem("dm_lang") || "en"; } catch (e) { return "en"; } }
+function danaiL() { return DANAI_L[danaiLang()] || DANAI_L.en; }
+function danaiAdd(text, who) { var m = document.getElementById("danaiMsgs"); var d = document.createElement("div"); d.className = "danai-msg " + who; d.textContent = text; m.appendChild(d); m.scrollTop = m.scrollHeight; return d; }
+function danaiBot(t) { return danaiAdd(t, "bot"); }
+function danaiChips(L) { var c = document.getElementById("danaiChips"); c.innerHTML = ""; L.chips.forEach(function (label, idx) { var b = document.createElement("button"); b.type = "button"; b.textContent = label; b.onclick = function () { danaiChip(idx); }; c.appendChild(b); }); }
+function danaiOpen() { var p = document.getElementById("danaiPanel"); if (!p) return; p.classList.add("open"); var fb = document.getElementById("danaiFab"); fb.classList.add("seen"); fb.style.display = "none"; var L = danaiL(); document.getElementById("danaiSub").textContent = L.sub; document.getElementById("danaiInput").placeholder = L.ph; document.getElementById("danaiSend").textContent = L.send; danaiChips(L); if (!danaiGreeted) { danaiGreeted = true; danaiBot(L.greet); } var inp = document.getElementById("danaiInput"); if (inp) inp.focus(); }
+function danaiClose() { document.getElementById("danaiPanel").classList.remove("open"); document.getElementById("danaiFab").style.display = "block"; }
+function danaiChip(idx) { var L = danaiL(); if (idx === 0) { danaiBot(L.a.coaching); } else if (idx === 1) { danaiBot(L.a.journeys); } else if (idx === 2) { danaiBot(L.a.broken); } else if (idx === 3) { danaiBot(L.a.dignity); } else if (idx === 4) { danaiState = { step: "q", q: "" }; danaiBot(L.askQ); } }
+function danaiMatch(t) { t = " " + t.toLowerCase() + " "; function has() { for (var i = 0; i < arguments.length; i++) { if (t.indexOf(arguments[i]) >= 0) return true; } return false; }
+  if (has("price", "cost", "prix", "precio", "combien", "cuesta", "tarif", " pay", "pago")) return "price";
+  if (has("join", " list", "interest", "inscri", "lista", "intérêt", "interés", "interes", "rejoindre", "unirme", "sign up", "register", "registr")) return "join";
+  if (has("book", " call", "appointment", "réserver", "reserver", "reservar", "calendly", "rendez-vous", "cita", "discovery")) return "book";
+  if (has("coach", "clarity", "rebuild", "divorce", "cdd", "session", "sesión", "sesion", "claridad", "clarté", "reconstru")) return "coaching";
+  if (has("broken", "heart", "cœur", "coeur", "corazón", "corazon", "association", "asociación")) return "broken";
+  if (has("dignity", "dignité", "dignidad", "homeless", "shelter", "sans-abri", "refugio", "sin hogar", "sinhogar")) return "dignity";
+  if (has("mentor", "legacy")) return "mentorship";
+  if (has("briefing", "hotel", "flight", "museum", "avion", "vuelo", "musée", "museo", "prépar", "prepar")) return "briefing";
+  if (has("journey", "trip", "travel", "voyage", "viaje", "viajar", "prochain", "próximo", "proximo", "destination", "destino", "when", "quand", "cuándo", "cuando", " next")) return "journeys";
+  if (has("who", "qui ", "quién", "quien", "group", "groupe", "grupo", "alone", "seul", "solo")) return "who";
+  if (has("contact", "email", "phone", "téléphone", "teléfono", "telefono", "write", "écrire", "escribir")) return "contact";
+  if (has("daniel", "king")) return "daniel";
+  return null; }
+function danaiReady(L, st) { var msg = "DanAI (danielmwendanga.com)\nName: " + (st.name || "") + "\nContact: " + (st.contact || "") + "\nMessage: " + (st.q || ""); var d = danaiBot(L.ready); var wa = document.createElement("a"); wa.className = "danai-send"; wa.textContent = L.wa; wa.target = "_blank"; wa.href = "https://wa.me/12024391448?text=" + encodeURIComponent(msg); var ml = document.createElement("a"); ml.className = "danai-send"; ml.textContent = L.mail; ml.href = "mailto:daniel@danielmwendanga.com?subject=" + encodeURIComponent("DanAI - danielmwendanga.com") + "&body=" + encodeURIComponent(msg); var done = function () { if (!danaiSent) { danaiSent = true; danaiBot(L.sent); } }; wa.onclick = done; ml.onclick = done; d.appendChild(document.createElement("br")); d.appendChild(wa); d.appendChild(ml); var m = document.getElementById("danaiMsgs"); m.scrollTop = m.scrollHeight; }
+function danaiSubmit(ev) { ev.preventDefault(); var inp = document.getElementById("danaiInput"); var text = inp.value.trim(); if (!text) return false; inp.value = ""; danaiAdd(text, "me"); var L = danaiL();
+  if (danaiState) { if (danaiState.step === "q") { danaiState.q = text; danaiState.step = "name"; danaiBot(L.askName); } else if (danaiState.step === "name") { danaiState.name = text; danaiState.step = "contact"; danaiBot(L.askContact); } else if (danaiState.step === "contact") { danaiState.contact = text; danaiReady(L, danaiState); danaiState = null; } return false; }
+  var k = danaiMatch(text);
+  if (k === "join") { danaiBot(L.a.join); danaiState = { step: "name", q: L.joinPreset }; danaiBot(L.askName); }
+  else if (k) { danaiBot(L.a[k]); }
+  else { danaiState = { step: "name", q: text }; danaiBot(L.fallback); }
+  return false; }
+window.addEventListener("load", function () { try { if (!sessionStorage.getItem("danaiWelcomed")) { sessionStorage.setItem("danaiWelcomed", "1"); setTimeout(danaiOpen, 1500); } } catch (e) {} });
+</script>
+
+
+
+
+</body>
+</html>
